@@ -1,5 +1,3 @@
-# Planned intervention, September 12, 02:00-07:00 UTC
-
 On September 12, we are launching a major update of Zenodo. We expect around ~5 hours of downtime from 02:00 to 07:00 UTC. 
 
 ### What will happen?
