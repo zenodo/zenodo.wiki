@@ -1,6 +1,6 @@
 # Planned intervention, September 12, 02:00 07:00 UTC
 
-On September 12, we are launching a major update of Zenodo. We expect around ~5 hours of downtime from 02:00 to 07:00 UTC. 
+On September 12, we are launching a major update of Zenodo. We expect around ~5 hours of downtime from 02:00 to 07:00 UTC due to data migration. 
 
 ### What will happen?
 We will be launching the update on a brand new production system, after migrating all Zenodo data into it. We will take down https://zenodo.org for around 5 hours to perform the migration.
