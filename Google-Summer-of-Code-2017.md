@@ -45,8 +45,11 @@ I4S - Interesting for Student (Would Student find this project interesting and f
 All projects are open for suggestion by the students with their ideas and modification/interestests and skills.
 
 ## Researcher Profiles
+
 **Difficulty:** 3/5
+
 **Relevant skills:** Data modeling (OOP, databases), Frontend (Javascript/AngularJS), Search (Elasticsearch DSL)
+
 Currently Zenodo does not offer any page for the researchers to showcase their work. We would like to build something simple (similar to GitHub user profiles), and relevant to readers. Prior to taking on this project we encourage you to look for other research/work social sites (GitHub, Orcid.org, Researchgate, Academia.edu, Linkedin, etc.) with user profiles and try to come up with a nice mix of features. If you want you can even create a quick profile page mockup and include it in the proposal (you will need include a URL).
 
 Some suggestions on profile-relevant information:
