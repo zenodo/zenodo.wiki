@@ -1,4 +1,6 @@
 # How to submit a proposal
+
+## How to prepare
 Zenodo development takes place on GitHub, where you can find open [issues](https://github.com/zenodo/zenodo/issues).
 If you haven't already, make sure you have read the **Elements of a Quality Proposal** section from the Students Guide [here](http://write.flossmanuals.net/gsocstudentguide/writing-a-proposal/). You should read the rest of the Guide, it's crucial for success!
  * Your proposal should follow the structure mentioned there and contain the seven sections (**Name and Contact Information**,... ,**Biographical Information**).
@@ -9,6 +11,17 @@ If you haven't already, make sure you have read the **Elements of a Quality Prop
       * **Deliverables**
         * Some of the projects require some initial investigation and research, include what you have found. Have you seen a similar feature somewhere else already? Mention it.
         * Don't be afraid to suggest a design or a roadmap for a module which might be "wrong". We mainly want to see if you have gave given the idea enough thoughts and if you understand what type of work given project involves. The fine details of the milestones and deadlines can be worked on later with your mentor.
+
+## Proposal template
+```
+  Name and Contact Information 
+  Title
+  Synopsis
+  Benefits to Community
+  Deliverables
+  Related Work
+  Biographical Information 
+```
 
 # Ideas List
 
