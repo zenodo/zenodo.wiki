@@ -31,6 +31,7 @@ Extra skills: Elasticsearch, machine learning
 * Search
 * Metadata extraction from different files (CSV).
 * Simple recommendation system
+* Two project ideas also require knowledge of machine learning and some basic Python data analysis tools (matplotlib, numpy).
 
 ## Advanced Data Previewers and Plotting
 D: 3.5/5, I4Z: 4/5, I4S: 3/5
