@@ -78,18 +78,29 @@ Some relevant technologies:
 * Part of the project can involve the analysis of the extraction algorithms and visualization of the results, e.g.: How accurate are the extracted titles?
 
 
-## Advanced Data Previewers and Plotting
-**Difficulty**: 3/5
+## Advanced Data Previewers
+**Difficulty**: 3.5/5
 **Relevant skills**: Strong frontend skills (Javascript, Bootstrap, HTML).
 
-* 3D models
-* more archive formats, tar.gz, rar
-* multiple image galleries/big images scaling/ iiif
-* graphs/plots for CSV data
-* Geographical metadata support
-* Ipython notebook rendering
-* Related: https://github.com/zenodo/zenodo/issues/461
-* TODO: Find out JS libraries for candidates
+Users can take a peek into the data currently stored on Zenodo without need to download it.
+At the moment only a handful of formats are supported: CSV, PDF, TIFF, PNG, JPG and ZIP.
+It would be great to extend it with more formats (Ipython notebook, geographical metadata previewing, 3D models, Plotting of CSV data), as well as improve our image previewing to support [IIIF](http://iiif.io/), so that large images can be scaled, rotated and cropped. This project requires strong knowledge of JavaScript and may involve using some of the off-shelf tools and libraries.
+
+Some more ideas:
+* GitHub Issue on research data previewing: https://github.com/zenodo/zenodo/issues/461
+* In-browser 3D models previewing library: http://vcg.isti.cnr.it/3dhop/
+* Extension of archive previewing formats with TAR.GZ and RAR
+* Multiple-image galleries for records with more than one image
+* Plotting of CSV data (simple 2D scatter plot)
+* Jupyter notebook previewing
+
+**Possible mentors**: Alex, Lars
+
+**Expected outcome**:
+
+* Extension of the [Invenio-Previewer](https://github.com/inveniosoftware/invenio-previewer) with richer previewers and more previewing formats
+* Integration of IIIF into image previewer
+
 
 ## Spam filtering and content classification
 
@@ -108,8 +119,22 @@ Some relevant technologies:
 
 
 ## Zenodo CLI
-D: 3/5, I4Z:4/5, I4S: 3/5
-Extra skills: REST API, Bash
+**Difficulty**: 3/5
+**Relevant skills**: REST API, OOP
 
-* Wrapper around REST API, with easy to use commands
-* Creating new deposits, updating metadata, uploading files
+There are two ways to get content into Zenodo - either by using the web interface, or by writing up a script (or user curl) which will call our REST API (see the REST API documentation here: https://zenodo.org/dev). Web interface is quite easy, but inefficient for large number of files or uploading multiple records at the same time. REST API is powerful, but requires some scripting knowledge. A perfect solution would be to create a simple Zenodo command line interface tool, which will allow users to perform batch operations, upload data directly from machines without graphical interface (e.g. servers), or upload huge dataset (hundreds of Gigabytes) by leaving the script running on a Tmux session instead of keeping the browser window alive. All of that would come without the need to know the REST API, or any scripting, only short help on the tool itself.
+
+The project will involve:
+* Reading and testing and very good understanding of Zenodo [REST API](https://zenodo.org/dev)
+  * You can use our [Sandbox](https://sandbox.zenodo.org/) instance for testing!
+* Propose a nice, clean CLI instructions for common actions such as:
+  * CRUD operations on a deposit
+  * Uploading of files to the deposit
+  * Publishing records
+  * Editing record's metadata
+  * Search from the CLI with JSON response, e.g.: ``zenodo_cli search "Higgs Boson"``
+* Write a self-documented CLI in Python, using [click](http://click.pocoo.org/5/) library
+
+**Expected outcome**:
+
+* A CLI tool which you can install with ``pip install zenodo-cli``
