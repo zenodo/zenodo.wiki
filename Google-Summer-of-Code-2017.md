@@ -45,17 +45,17 @@ I4S - Interesting for Student (Would Student find this project interesting and f
 All projects are open for suggestion by the students with their ideas and modification/interestests and skills.
 
 ## Researcher Profiles
-D: 2.5/5, I4Z: 5/5, I4S: 3.5/5
-Extra skills: Data modeling, basic Javascript/AngularJS
+**Difficulty:** 3/5
+**Relevant skills:** Data modeling (OOP, databases), Frontend (Javascript/AngularJS), Search (Elasticsearch DSL)
+Currently Zenodo does not offer any page for the researchers to showcase their work. We would like to build something simple (similar to GitHub user profiles), and relevant to readers. Prior to taking on this project we encourage you to look for other research/work social sites (GitHub, Orcid.org, Researchgate, Academia.edu, Linkedin, etc.) with user profiles and try to come up with a nice mix of features. If you want you can even create a quick profile page mockup and include it in the proposal (you will need include a URL).
 
-* Public list of records, exposed recently added papers, top articles by researcher (look at altmetrics).
-* Researcher contribution frequency (calendar, ala GitHub)
-* Researcher branding (Picture, Bio, "skills" ala linkedin)
-* Messaging system (does not use email, but internal system messages, only notify of new messages by email, opt-out of messaging available to user)
-* Connecting with other users (Friends), then allow messaging to friends only (by default).
-* Altmetric for Researcher (related: https://github.com/lnielsen/zenodo-secret/issues/86)
-  * Find out what can we offer with Free API http://api.altmetric.com/
-    * Due to rate limiting it might be necessary to write up a system which is refreshing the altmetric stats periodically only.
+Some suggestions on profile-relevant information:
+* List of Zenodo records, with highlighted recently added papers, top articles by researcher.
+* Researcher activity (Contributions calendar ala GitHub)
+* Researcher "branding": Picture, Short Bio, "Skills", "Interests", etc.
+* Profiles might include a simple messaging system - How can you contact this researcher?
+* "Following" other users.
+* Some basic statistics about the researcher's total contribution.
 
 ## Metadata extraction from files.
 D: 4.5/5, I4Z: 3/5, I4S: 4/5
