@@ -1,16 +1,15 @@
 # How to submit a proposal
-
-## General guidelines
+In this section you will the information on how to write a good proposal. Please read the guidelines carefully. You can use the template included below.
+## Guidelines
 If you haven't already, make sure you have read the **Elements of a Quality Proposal** section from the Students Guide [here](http://write.flossmanuals.net/gsocstudentguide/writing-a-proposal/). You should read the rest of the Guide, it's crucial for success!
- * Your proposal should follow the structure mentioned there and contain the seven sections (**Name and Contact Information**,... ,**Biographical Information**).
-   * Some tips for each section:
-      * GSoC proposal submission system should allow you to choose one of the 5 tags, each corresponding to a project on the Ideas List, choose the one according with your project choice.
-      * **Related work** - If you have closed any issues on Zenodo tagged `low-hanging-fruit`, include the PR URLs. This will help us assess your technical skills better! Code speaks more than words!
-      * **Synopsis** - You might want to include one or two sentences on why you would like to contribute to Zenodo (optional)
-      * **Deliverables**
-        * Some of the projects require some initial investigation and research, include what you have found. Have you seen a similar feature somewhere else already? Mention it.
-        * Don't be afraid to suggest a design or a roadmap for a module which might be "wrong". We mainly want to see if you have gave given the idea enough thoughts and if you understand what type of work given project involves. The fine details of the milestones and deadlines can be worked on later with your mentor.
-
+ * Your proposal should follow the structure mentioned in the **Elements of a Quality Proposal** and contain the seven sections (**Name and Contact Information**,... ,**Biographical Information**). Some tips:
+   * GSoC proposal submission system should allow you to choose one of the 5 tags, each corresponding to a project on the Ideas List, choose the one according with your project choice.
+   * **Related work** - If you have closed any issues on Zenodo tagged `low-hanging-fruit`, include the PR URLs. This will help us assess your technical skills better! Code speaks more than words!
+   * **Synopsis** - You might want to include one or two sentences on why you would like to contribute to Zenodo (optional)
+   * **Deliverables**
+     * Some of the projects require some initial investigation and research, include what you have found. Have you seen a similar feature somewhere else already? Mention it!
+     * Don't be afraid to suggest a design or a roadmap for a module which might be "wrong". We want to see if you have gave given the idea enough thoughts and if you understand what type of work given project involves. The fine details of the milestones and deadlines can be worked on later with your mentor. Nonetheless, be specific and treat it as a real Software Engineering work plan.
+ * Feel free to write longer document if you have a lot to say, but stay relevant.
 ## Proposal template
 
 ##### Name and Contact Information:
