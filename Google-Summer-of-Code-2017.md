@@ -71,7 +71,11 @@ Some relevant technologies:
 
 **Possible mentors**: Krzysztof, Alex
 
-**Expected outcome**: An Invenio module capable of ingesting files from the system, processing them according with the filetype, and resulting in an extracted metadata JSON. Module should be generic and allowing for further extension with other file formats in the future. Part of the project can involve the analysis of the extraction algorithms and visualization of the results, e.g.: How accurate are the extracted titles?
+**Expected outcome**:
+
+* An Invenio module capable of ingesting files from the system, processing them according with the filetype, and resulting in an extracted metadata JSON.
+* Module should be generic and allowing for further extension with other file formats in the future.
+* Part of the project can involve the analysis of the extraction algorithms and visualization of the results, e.g.: How accurate are the extracted titles?
 
 
 ## Advanced Data Previewers and Plotting
