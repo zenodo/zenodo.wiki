@@ -1,1 +1,66 @@
-Test
+# Ideas
+
+D - Difficulty
+
+I4Z - Interesting for Zenodo (Priority of this project for us)
+
+I4S - Interesting for Student (Would Student find this project interesting and fun to work on?)
+
+All projects are open for suggestion by the students with their ideas and modification/interestests and skills.
+
+## Researcher Profiles
+D: 2.5/5, I4Z: 5/5, I4S: 3.5/5
+Extra skills: Data modeling, basic Javascript/AngularJS
+
+* Public list of records, exposed recently added papers, top articles by researcher (look at altmetrics).
+* Researcher contribution frequency (calendar, ala GitHub)
+* Researcher branding (Picture, Bio, "skills" ala linkedin)
+* Messaging system (does not use email, but internal system messages, only notify of new messages by email, opt-out of messaging available to user)
+* Connecting with other users (Friends), then allow messaging to friends only (by default).
+* Altmetric for Researcher (related: https://github.com/lnielsen/zenodo-secret/issues/86)
+  * Find out what can we offer with Free API http://api.altmetric.com/
+    * Due to rate limiting it might be necessary to write up a system which is refreshing the altmetric stats periodically only.
+
+## Metadata extraction from files.
+D: 4.5/5, I4Z: 3/5, I4S: 4/5
+Extra skills: Elasticsearch, machine learning
+
+* Apache Tika
+* Search
+* Metadata extraction from different files (CSV).
+* Simple recommendation system
+
+## Advanced Data Previewers and Plotting
+D: 3.5/5, I4Z: 4/5, I4S: 3/5
+Extra skills: Javascript, Angular, Python
+
+* 3D models
+* more archive formats, tar.gz, rar
+* multiple image galleries/big images scaling/ iiif
+* graphs/plots for CSV data
+* Geographical metadata support
+* Ipython notebook rendering
+* Related: https://github.com/zenodo/zenodo/issues/461
+* TODO: Find out JS libraries for candidates
+
+## Spam filter content detection
+
+D: 4/5, I4Z: 4.5/5, I4S: 4/5
+Extra skills: Machine Learning and Statistics
+
+* Main target is Communities and Records
+* Deliverables
+  * MVP: Generic implementation of classifier for JSON data input with simple
+    programmatic API and configuration
+  * Ideal: Infrastructure documentation for running the tool (maybe Dockerfile),
+    Celery tasks, notifications, Basic Results UI
+* "Training" dataset could be exported from currently deleted spam records
+* Usage of popular ML Python libraries (SciKit, TensorFlow, etc)
+
+
+## Zenodo CLI
+D: 3/5, I4Z:4/5, I4S: 3/5
+Extra skills: REST API, Bash
+
+* Wrapper around REST API, with easy to use commands
+* Creating new deposits, updating metadata, uploading files
