@@ -36,21 +36,15 @@ If you haven't already, make sure you have read the **Elements of a Quality Prop
 
 # Ideas List
 
-D - Difficulty
-
-I4Z - Interesting for Zenodo (Priority of this project for us)
-
-I4S - Interesting for Student (Would Student find this project interesting and fun to work on?)
-
-All projects are open for suggestion by the students with their ideas and modification/interestests and skills.
+All projects from the list require very good knowledge of Python. Previous experience with Flask, Django or other Python web framework is a big plus!. All of the projects require basic knowledge of OOP, relational databases, unless mentioned in **Relevant skills**, then it's treated as strong requirement and good understanding.
 
 ## Researcher Profiles
 
 **Difficulty:** 3/5
 
-**Relevant skills:** Data modeling (OOP, databases), Frontend (Javascript/AngularJS), Search (Elasticsearch DSL)
+**Relevant skills:** Data modeling (OOP, databases), Frontend (Javascript/AngularJS), Search (Elasticsearch DSL), REST API
 
-Currently Zenodo does not offer any page for the researchers to showcase their work. We would like to build something simple (similar to GitHub user profiles), and relevant to readers. Prior to taking on this project we encourage you to look for other research/work social sites (GitHub, Orcid.org, Researchgate, Academia.edu, Linkedin, etc.) with user profiles and try to come up with a nice mix of features. If you want you can even create a quick profile page mockup and include it in the proposal (you will need include a URL).
+Currently Zenodo does not offer any public pages for the researchers to showcase their work. We would like to build something simple (similar to GitHub user profiles), and relevant to readers. Prior to taking on this project we encourage you to look for other research/work social sites (GitHub, Orcid.org, Researchgate, Academia.edu, Linkedin, etc.) with user profiles and try to come up with a nice mix of features. If you want you can even create a quick profile page mockup and include it in the proposal (you will need include a URL).
 
 Some suggestions on profile-relevant information:
 * List of Zenodo records, with highlighted recently added papers, top articles by researcher.
@@ -60,9 +54,13 @@ Some suggestions on profile-relevant information:
 * "Following" other users.
 * Some basic statistics about the researcher's total contribution.
 
+**Expected outcome**: A public profile page showcasing a researcher's work.
+
+**Possible mentors**: Krzysztof, Alex
+
 ## Metadata extraction from files.
 D: 4.5/5, I4Z: 3/5, I4S: 4/5
-Extra skills: Elasticsearch, machine learning
+Extra skills: Search (Elasticsearch DSL), machine learning
 
 * Apache Tika
 * Search
@@ -82,10 +80,11 @@ Extra skills: Javascript, Angular, Python
 * Related: https://github.com/zenodo/zenodo/issues/461
 * TODO: Find out JS libraries for candidates
 
-## Spam filter content detection
+## Spam filtering and content classification
 
-D: 4/5, I4Z: 4.5/5, I4S: 4/5
-Extra skills: Machine Learning and Statistics
+**Difficulty**: 5/5
+
+**Relevant skills**: Data modeling (OOP, JSON), Machine Learning (SciKit-learn, NumPy, SciPy), Data Analysis (NumPy, Matplotlib)
 
 * Main target is Communities and Records
 * Deliverables
