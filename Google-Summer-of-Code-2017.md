@@ -3,9 +3,8 @@ Zenodo development takes place on GitHub, where you can find open [issues](https
 If you haven't already, make sure you have read the **Elements of a Quality Proposal** section from the Students Guide [here](http://write.flossmanuals.net/gsocstudentguide/writing-a-proposal/). You should read the rest of the Guide, it's crucial for success!
  * Your proposal should follow the structure mentioned there and contain the seven sections (``Name and Contact Information``,... ,'``Biographical Information``).
    * Some tips:
-      * In the **Title** section just copy the title of the project you are applying for.
-
-      * If you have closed any issues on Zenodo tagged `low-hanging-fruit`, include the PR URLs in the ``Related Work`` section. This will help us assess your technical skills better! Code speaks more than words!
+      * GSoC proposal submission system should allow you to choose one of the 5 tags, each corresponding to a project on the Ideas List, choose the one according with your project choice.
+      * If you have closed any issues on Zenodo tagged `low-hanging-fruit`, include the PR URLs in the **Related Work** section. This will help us assess your technical skills better! Code speaks more than words!
 
 # Ideas List
 
