@@ -1,4 +1,4 @@
-# Ideas
+# Ideas List
 
 D - Difficulty
 
