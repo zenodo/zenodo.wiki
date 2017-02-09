@@ -13,7 +13,7 @@ If you haven't already, make sure you have read the **Elements of a Quality Prop
 
 ## Proposal template
 
-### Name and Contact Information:
+##### Name and Contact Information:
   Firstname, Lastname, email, GitHub handle, twitter handle, Homepage URL,...
 ### Title:
     Project title - your subtitle (optional)
