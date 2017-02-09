@@ -14,24 +14,23 @@ If you haven't already, make sure you have read the **Elements of a Quality Prop
 ## Proposal template
 
 ##### Name and Contact Information:
-  Firstname, Lastname, email, GitHub handle, twitter handle, Homepage URL,...
-### Title:
+  Firstname Lastname, email, GitHub handle, twitter handle, Homepage URL, Skype/Hangouts handle for video conferencing
+##### Title:
     Project title - your subtitle (optional)
-  Synopsis:
+##### Synopsis:
     One or two sentences on why you chose Zenodo from the organizations list and selected this specific project - Do you like the technical challenge? Do you want to see the feature go live?.
     The rest of the synopsis.
-  Benefits to Community:
+##### Benefits to Community:
     What problem does my project address? How does it make Zenodo better? How does it make Open Science better?
-  Deliverables:
+##### Deliverables:
     Plan of work, milestones, deadlines, draft of the idea and proposed solution.
-  Related Work:
+##### Related Work:
     Hey, did something similar in the past!. Also, I closed the following Zenodo issues:
     * URL to PR or Issue
     * URL to PR or Issue
 
-  Biographical Information:
+##### Biographical Information:
     <Your experience, skills, education, work, coding experience, scientific contributions>
-```
 
 # Ideas List
 
