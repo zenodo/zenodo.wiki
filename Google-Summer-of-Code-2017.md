@@ -12,10 +12,10 @@ If you haven't already, make sure you have read the **Elements of a Quality Prop
         * Don't be afraid to suggest a design or a roadmap for a module which might be "wrong". We mainly want to see if you have gave given the idea enough thoughts and if you understand what type of work given project involves. The fine details of the milestones and deadlines can be worked on later with your mentor.
 
 ## Proposal template
-```
-  Name and Contact Information:
-    Firstname, Lastname, email, GitHub handle, twitter handle, Homepage URL,...
-  Title:
+
+### Name and Contact Information:
+  Firstname, Lastname, email, GitHub handle, twitter handle, Homepage URL,...
+### Title:
     Project title - your subtitle (optional)
   Synopsis:
     One or two sentences on why you chose Zenodo from the organizations list and selected this specific project - Do you like the technical challenge? Do you want to see the feature go live?.
