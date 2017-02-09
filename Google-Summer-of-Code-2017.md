@@ -79,8 +79,8 @@ Some relevant technologies:
 
 
 ## Advanced Data Previewers and Plotting
-D: 3.5/5, I4Z: 4/5, I4S: 3/5
-Extra skills: Javascript, Angular, Python
+**Difficulty**: 3/5
+**Relevant skills**: Strong frontend skills (Javascript, Bootstrap, HTML).
 
 * 3D models
 * more archive formats, tar.gz, rar
