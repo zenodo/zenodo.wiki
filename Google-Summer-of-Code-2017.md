@@ -19,19 +19,16 @@ Extra skills: Data modeling, basic Javascript/AngularJS
 * Researcher branding (Picture, Bio, "skills" ala linkedin)
 * Messaging system (does not use email, but internal system messages, only notify of new messages by email, opt-out of messaging available to user)
 * Connecting with other users (Friends), then allow messaging to friends only (by default).
-* Altmetric for Researcher (related: https://github.com/lnielsen/zenodo-secret/issues/86)
-  * Find out what can we offer with Free API http://api.altmetric.com/
-    * Due to rate limiting it might be necessary to write up a system which is refreshing the altmetric stats periodically only.
 
-## Metadata extraction from files.
+
+## Metadata extraction from research data
 D: 4.5/5, I4Z: 3/5, I4S: 4/5
 Extra skills: Elasticsearch, machine learning
 
 * Apache Tika
-* Search
-* Metadata extraction from different files (CSV).
-* Simple recommendation system
-* Two project ideas also require knowledge of machine learning and some basic Python data analysis tools (matplotlib, numpy).
+* Search of extracted metadata
+* Metadata extraction from different files (CSV, FITS,..)
+* Basic data analysis skills and Python data analysis tools (matplotlib, numpy).
 
 ## Advanced Data Previewers and Plotting
 D: 3.5/5, I4Z: 4/5, I4S: 3/5
@@ -46,7 +43,7 @@ Extra skills: Javascript, Angular, Python
 * Related: https://github.com/zenodo/zenodo/issues/461
 * TODO: Find out JS libraries for candidates
 
-## Spam filter content detection
+## Spam filter and content classification module
 
 D: 4/5, I4Z: 4.5/5, I4S: 4/5
 Extra skills: Machine Learning and Statistics
@@ -59,7 +56,7 @@ Extra skills: Machine Learning and Statistics
     Celery tasks, notifications, Basic Results UI
 * "Training" dataset could be exported from currently deleted spam records
 * Usage of popular ML Python libraries (SciKit, TensorFlow, etc)
-
+* Classify content based on metadata into popular labels (Astronomy, Biology, ...)
 
 ## Zenodo CLI
 D: 3/5, I4Z:4/5, I4S: 3/5
