@@ -1,6 +1,6 @@
 # How to submit a proposal
 
-## How to prepare
+## General guidelines
 If you haven't already, make sure you have read the **Elements of a Quality Proposal** section from the Students Guide [here](http://write.flossmanuals.net/gsocstudentguide/writing-a-proposal/). You should read the rest of the Guide, it's crucial for success!
  * Your proposal should follow the structure mentioned there and contain the seven sections (**Name and Contact Information**,... ,**Biographical Information**).
    * Some tips for each section:
