@@ -37,6 +37,8 @@ If you haven't already, make sure you have read the **Elements of a Quality Prop
 
 All projects from the list require very good knowledge of Python. Previous experience with Flask, Django or other Python web framework is a big plus!. All of the projects require basic knowledge of OOP, relational databases, unless mentioned in **Relevant skills**, then it's treated as strong requirement and good understanding.
 
+All projects from the list involve initial planning and design of the module/feature, coding and execution, and finally documentation. Those have to be accounted for in the proposal.
+
 ## Researcher Profiles
 
 **Difficulty:** 2.5/5
@@ -106,21 +108,26 @@ Some more ideas:
 
 **Difficulty**: 5/5
 
-**Relevant skills**: Data modeling (OOP, JSON), Machine Learning (SciKit-learn, NumPy, SciPy), Data Analysis (NumPy, Matplotlib)
+**Relevant skills**: Data modeling (OOP, JSON), Machine Learning (SciKit-learn, NumPy, SciPy, TensorFlow), Data Analysis (NumPy, Matplotlib)
 
-* Main target is Communities and Records
-* Deliverables
-  * MVP: Generic implementation of classifier for JSON data input with simple
-    programmatic API and configuration
-  * Ideal: Infrastructure documentation for running the tool (maybe Dockerfile),
-    Celery tasks, notifications, Basic Results UI
-* "Training" dataset could be exported from currently deleted spam records
-* Usage of popular ML Python libraries (SciKit, TensorFlow, etc)
+*Note: This is a challenging project, but offering a research flavour!*
 
+Zenodo as many open repositories, will sooner or later will have to face the problem with Spam content.
+The idea of this project is to analyze current Zenodo records metadata (which is public domain - CC0!), and do some basic data analysis to determine whether we can train a classifier of spam records (you can count on us to gather the already labelled spam records). The classifier can be off the shelf open source product, but also a custom implementation of some classifier. Moreover, since this problem can be treated more generally, it would be even better to create a module for general metadata classification and training of the different classifiers and aggregators, e.g.: classification of records by scientific domain, keywords, topics. The result of such classifier would be a small metadata information (JSON).
+
+**Expected outcome**:
+  * Initial data analysis of current Zenodo records based on spam records.
+  * Generic Invenio module implementation of classifier for JSON data input with simple programmatic API and configuration.
+    * Extendible with classifiers through entry-points.
+  * Infrastructure documentation for running the tool (a Dockerfile), with Celery tasks, notifications, results UI
+
+**Possible mentors**: Alex, Krzysztof
 
 ## Zenodo CLI
+
 **Difficulty**: 3/5
-**Relevant skills**: REST API, OOP
+
+**Relevant skills**: REST API, Data modeling (OOP, CLI design)
 
 There are two ways to get content into Zenodo - either by using the web interface, or by writing up a script (or user curl) which will call our REST API (see the REST API documentation here: https://zenodo.org/dev). Web interface is quite easy, but inefficient for large number of files or uploading multiple records at the same time. REST API is powerful, but requires some scripting knowledge. A perfect solution would be to create a simple Zenodo command line interface tool, which will allow users to perform batch operations, upload data directly from machines without graphical interface (e.g. servers), or upload huge dataset (hundreds of Gigabytes) by leaving the script running on a Tmux session instead of keeping the browser window alive. All of that would come without the need to know the REST API, or any scripting, only short help on the tool itself.
 
@@ -135,6 +142,4 @@ The project will involve:
   * Search from the CLI with JSON response, e.g.: ``zenodo_cli search "Higgs Boson"``
 * Write a self-documented CLI in Python, using [click](http://click.pocoo.org/5/) library
 
-**Expected outcome**:
-
-* A CLI tool which you can install with ``pip install zenodo-cli``
+**Expected outcome**: A CLI tool which you can install with ``pip install zenodo-cli``. Detailed usage guide with documentation.
