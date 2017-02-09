@@ -1,6 +1,6 @@
 # How to submit a proposal
 How to
-# List of Ideas
+# Ideas List
 
 D - Difficulty
 
