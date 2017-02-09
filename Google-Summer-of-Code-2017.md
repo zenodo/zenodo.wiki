@@ -1,6 +1,6 @@
 # How to submit a proposal
 
-## General guidelines
+## How to prepare
 If you haven't already, make sure you have read the **Elements of a Quality Proposal** section from the Students Guide [here](http://write.flossmanuals.net/gsocstudentguide/writing-a-proposal/). You should read the rest of the Guide, it's crucial for success!
  * Your proposal should follow the structure mentioned there and contain the seven sections (**Name and Contact Information**,... ,**Biographical Information**).
    * Some tips for each section:
@@ -39,7 +39,7 @@ All projects from the list require very good knowledge of Python. Previous exper
 
 ## Researcher Profiles
 
-**Difficulty:** 3/5
+**Difficulty:** 2.5/5
 
 **Relevant skills:** Data modeling (OOP, databases), Frontend (Javascript/AngularJS), Search (Elasticsearch DSL), REST API
 
@@ -53,18 +53,26 @@ Some suggestions on profile-relevant information:
 * "Following" other users.
 * Some basic statistics about the researcher's total contribution.
 
-**Expected outcome**: A public profile page showcasing a researcher's work.
+**Expected outcome**: A public profile page showcasing a researcher's work. A REST API endpoint allowing to query for researcher profile.
+
+**Possible mentors**: Alex, Lars, Krzysztof
+
+## Research data metadata extraction
+
+**Difficulty**: 4.5/5
+
+**Relevant skills**: Data modeling (OOP, JSON Schema), Search (Elasticsearch DSL), Apache Tika, Simple Data Visualization (Matplotlib)
+
+Data stored on Zenodo would have very little meaning if it wasn't for the metadata. Metadata is simply data that describes the data (so meta!). At the moment when you upload a paper, piece of data or software to Zenodo, you are required to provide some basic metadata on the content. This is provided by the user, but perhaps we could let the data speak for itself! The basic idea of this project is to create a simple module which will take a single piece of data (a file), and depending on its format, output a some basic metadata, such as: Title, Abstract, Keywords, Authors (from PDFs), or even other such as image metadata, .CSV labels, Geo-spatial information, audio information, video metadata. It's a lot of different formats to handle, but you can use off the shelf tools! A large part of this project will be the design of a JSON Schema, which will standardize the expected output from this module, as well as allow to search the metadata.
+
+Some relevant technologies:
+* Apache Tika
+* Metadata extraction from different files (CSV, FITS, PDF)
 
 **Possible mentors**: Krzysztof, Alex
 
-## Metadata extraction from files.
-D: 4.5/5, I4Z: 3/5, I4S: 4/5
-Extra skills: Search (Elasticsearch DSL), machine learning
+**Expected outcome**: An Invenio module capable of ingesting files from the system, processing them according with the filetype, and resulting in an extracted metadata JSON. Module should be generic and allowing for further extension with other file formats in the future. Part of the project can involve the analysis of the extraction algorithms and visualization of the results, e.g.: How accurate are the extracted titles?
 
-* Apache Tika
-* Search
-* Metadata extraction from different files (CSV).
-* Simple recommendation system
 
 ## Advanced Data Previewers and Plotting
 D: 3.5/5, I4Z: 4/5, I4S: 3/5
