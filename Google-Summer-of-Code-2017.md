@@ -99,12 +99,12 @@ We don't expect you to know all of the extra requirements, but basic requirement
 
 #### Projects difficulty
 
-The project difficulty span from a 2nd-3rd Semester BSc Computer Science (Difficulty: 2.5 - 4) course to an advanced MSc Computer Science course (4.5 - 5.0).
+The project difficulty span from a 2nd-5th Semester BSc Computer Science course (Difficulty: 2.5 - 4) to an advanced class in MSc Computer Science course (4.5 - 5.0).
 
 All projects from the list involve:
 
-* Initial planning and design of the module/feature
-* Coding and writing tests
+* Initial planning and design of the module or a feature
+* Coding and writing unit tests
 * Developer's (and sometimes User's) documentation.
 
 Those have to be accounted for in the proposal's **Deliverables**.
