@@ -1,5 +1,6 @@
 # Introduction
-Welcome to Zenodo's Google Summer of Code 2017. On this page you will find all information related to our participation in the program this year.
+
+Welcome to Zenodo's Google Summer of Code 2017. On this page you will find all necessary information related to GSoC and getting started with Zenodo. If you find any information missing, let us know and we'll include it.
 
 # Table of Contents
 
