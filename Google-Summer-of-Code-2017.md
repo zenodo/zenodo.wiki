@@ -1,3 +1,6 @@
+1. [How to submit a proposal](#how-to-submit-a-proposal)
+1. [Ideas List](#ideas-list)
+
 # How to submit a proposal
 In this section you will the information on how to write a good proposal. Please read the guidelines carefully. You can use the template included below.
 ## Guidelines
