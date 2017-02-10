@@ -19,13 +19,10 @@ If you haven't already, make sure you have read the **Elements of a Quality Prop
    * **Deliverables**
      * Some of the projects require some initial investigation and research, include what you have found. Have you seen a similar feature somewhere else already? Mention it!
      * Don't be afraid to suggest a design or a roadmap for a module which might be "wrong". We want to see if you have gave given the idea enough thoughts and if you understand what type of work given project involves. The fine details of the milestones and deadlines can be worked on later with your mentor. Nonetheless, be specific and treat it as a real Software Engineering work plan.
- * Feel free to write longer document if you have a lot to write, but stay relevant to the project.
-
+ * Document should not be too long (2-4 pages). Feel free to write longer document if prefer, but please stay relevant to the project.
  * You can use the template below to start on your proposal.
 
 ## Proposal template
-
-
 
 ##### Name and Contact Information:
   Firstname Lastname, email, GitHub handle, twitter handle, Homepage URL, Skype/Hangouts handle for video conferencing
