@@ -19,6 +19,8 @@ Welcome to Zenodo's Google Summer of Code 2017. On this page you will find all n
   1. [Guidelines](#guidelines)
   1. [Proposal template](#proposal-template)
 
+1. [Mentors](#mentors)
+
 # General Information
 
 ## Code and documentation
@@ -128,7 +130,7 @@ Some suggestions on profile-relevant information:
 
 **Expected outcome**: A public profile page showcasing a researcher's work. A REST API endpoint allowing to query for researcher profile.
 
-**Possible mentors**: Alex, Lars, Krzysztof
+**Possible mentors**: Alex, Krzysztof, Jose
 
 ### Research data metadata extraction
 
@@ -226,7 +228,7 @@ The project will involve:
 
 **Expected outcome**: A CLI tool which you can install with ``pip install zenodo-cli``. Apart from the technical documentation, the tool will require a detailed user guide with examples.
 
-**Possible mentors**: Krzysztof, Lars
+**Possible mentors**: Krzysztof, Lars, Jose
 
 # How to submit a proposal
 In this section you will the information on how to write a good proposal. Please read the guidelines carefully. You can use the template included below.
@@ -264,3 +266,22 @@ Hey, did something similar in the past!. Also, I harvested the following Zenodo 
 
 ##### Biographical Information:
 Your education, work experience, coding skills, education, scientific contributions, open source contributions and more
+
+# Mentors
+
+* Krzysztof Nowak
+  * Roles: Organization Admin, Mentor
+  * Gitter: [https://gitter.im/krzysztof](https://gitter.im/krzysztof)
+  * Email: k.nowak@cern.ch
+* Alexander Ioannidis
+  * Roles: Organization Admin, Mentor
+  * Gitter: [https://gitter.im/slint](https://gitter.im/slint)
+  * Email: k.ioannidis@cern.ch
+* Lars Holm Nielsen
+  * Roles: Mentor
+  * Gitter: [https://gitter.im/lnielsen](https://gitter.im/lnielsen)
+  * Email: lars.holm.nielsen@cern.ch
+* Jose Benito Gonzalez
+  * Roles: Mentor
+  * Gitter: [https://gitter.im/jbenito3](https://gitter.im/jbenito3)
+  * Email: jose.benito.gonzalez@cern.ch
