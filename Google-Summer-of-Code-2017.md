@@ -186,7 +186,7 @@ Some more ideas:
 
 **Relevant skills**: Data modeling (OOP, JSON), Machine Learning (SciKit-learn, NumPy, SciPy, TensorFlow), Data Analysis (NumPy, Matplotlib)
 
-Note: This is a challenging project, but offering a research flavor. *Great for PhD students!*.
+**Note: This is a challenging project, but offering a research flavor. Great for PhD students!**.
 
 Zenodo as many open repositories, will sooner or later will have to face the problem with spam content.
 The idea of this project is to analyze current Zenodo records metadata (which is public domain - CC0), and do some basic data analysis to determine whether we can train a classifier of spam records (you can count on us to help you gather the already labelled spam records on Zenodo). The classifier can be off-the-shelf open source tool, but also a custom implementation of some classifier.
