@@ -269,25 +269,9 @@ Your education, work experience, coding skills, education, scientific contributi
 
 # Mentors
 
-* Krzysztof Nowak
-  * Roles: Organization Admin, Mentor
-  * Gitter: [https://gitter.im/krzysztof](https://gitter.im/krzysztof)
-  * Email: k.nowak@cern.ch
-* Alexander Ioannidis
-  * Roles: Organization Admin, Mentor
-  * Gitter: [https://gitter.im/slint](https://gitter.im/slint)
-  * Email: k.ioannidis@cern.ch
-* Lars Holm Nielsen ![](https://avatars3.githubusercontent.com/u/1698163?v=3&s=80)
-  * Roles: Mentor
-  * Gitter: [https://gitter.im/lnielsen](https://gitter.im/lnielsen)
-  * Email: lars.holm.nielsen@cern.ch
-* Jose Benito Gonzalez
-  * Roles: Mentor
-  * Gitter: [https://gitter.im/jbenito3](https://gitter.im/jbenito3)
-  * Email: jose.benito.gonzalez@cern.ch
-|  |  |  |  |  |
-|--|--|--|--|--|
-| ![](https://avatars1.githubusercontent.com/u/656365?v=3&s=80) | Krzysztof Nowak | Organization Admin, Mentor | Gitter: [https://gitter.im/krzysztof](https://gitter.im/krzysztof) | Email: k.nowak@cern.ch |
-| ![](https://avatars3.githubusercontent.com/u/1814661?v=3&s=80) | Alexander Ioannidis | Organization Admin, Mentor | Gitter: [https://gitter.im/slint](https://gitter.im/slint) | Email: a.ioannidis@cern.ch |
-| ![](https://avatars3.githubusercontent.com/u/1698163?v=3&s=80) | Lars Holm Nielsen | Mentor | Gitter: [https://gitter.im/lnielsen](https://gitter.im/lnielsen) | Email: lars.holm.nielsen@cern.ch |
-| ![](https://avatars0.githubusercontent.com/u/717470?v=3&s=80) | Jose Benito Gonzalez | Mentor | Gitter: [https://gitter.im/jbenito3](https://gitter.im/jbenito3) | Email: jose.benito.gonzalez@cern.ch |
+|   | Name | Roles | Gitter | Email |
+|---|---|---|---|---|
+| ![](https://avatars1.githubusercontent.com/u/656365?v=3&s=80) | Krzysztof Nowak | Organization Admin, Mentor |  [https://gitter.im/krzysztof](https://gitter.im/krzysztof) | k.nowak@cern.ch (weekdays) / kn@linux.com (weekends) |
+| ![](https://avatars3.githubusercontent.com/u/1814661?v=3&s=80) | Alexander Ioannidis | Organization Admin, Mentor | [https://gitter.im/slint](https://gitter.im/slint) | a.ioannidis@cern.ch |
+| ![](https://avatars3.githubusercontent.com/u/1698163?v=3&s=80) | Lars Holm Nielsen | Mentor | [https://gitter.im/lnielsen](https://gitter.im/lnielsen) | lars.holm.nielsen@cern.ch |
+| ![](https://avatars0.githubusercontent.com/u/717470?v=3&s=80) | Jose Benito Gonzalez | Mentor | [https://gitter.im/jbenito3](https://gitter.im/jbenito3) | jose.benito.gonzalez@cern.ch |
