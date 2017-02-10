@@ -2,9 +2,6 @@
 Welcome to Zenodo's Google Summer of Code 2017. On this page you will find all information related to our participation in the program this year.
 
 # Table of Contents
-1. [How to submit a proposal](#how-to-submit-a-proposal)
-  1. [Guidelines](#guidelines)
-  1. [Proposal template](#proposal-template)
 
 1. [Ideas List](#ideas-list)
   1. [Researcher Profiles](#researcher-profiles)
@@ -12,6 +9,12 @@ Welcome to Zenodo's Google Summer of Code 2017. On this page you will find all i
   1. [Advanced Data Previewers](#advanced-data-previewers)
   1. [Spam filtering and content classification](#spam-filtering-and-content-classification)
   1. [Zenodo CLI](#zenodo-cli)
+
+1. [How to submit a proposal](#how-to-submit-a-proposal)
+  1. [Guidelines](#guidelines)
+  1. [Proposal template](#proposal-template)
+
+1. [Contact](#contact)
 
 # How to submit a proposal
 In this section you will the information on how to write a good proposal. Please read the guidelines carefully. You can use the template included below.
