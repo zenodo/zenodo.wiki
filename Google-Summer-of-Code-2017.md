@@ -143,14 +143,13 @@ Some relevant technologies:
 * Apache Tika
 * Metadata extraction from different files (CSV, FITS, PDF)
 
-**Possible mentors**: Krzysztof, Alex
-
 **Expected outcome**:
 
 * An Invenio module capable of ingesting files from the system, processing them according with the filetype, and resulting in an extracted metadata JSON.
 * Module should be generic and allowing for further extension with other file formats in the future.
 * Part of the project can involve the analysis of the extraction algorithms and visualization of the results, e.g.: How accurate are the extracted titles?
 
+**Possible mentors**: Krzysztof, Alex
 
 ### Advanced Data Previewers
 **Difficulty**: 3-4 / 5 (Depending on the amount of previewers proposed for a Project)
@@ -172,13 +171,12 @@ Some more ideas:
 * Plotting of CSV data (simple 2D scatter plot)
 * Jupyter notebook previewing
 
-**Possible mentors**: Alex, Lars
-
 **Expected outcome**:
 
 * Extension of the [Invenio-Previewer](https://github.com/inveniosoftware/invenio-previewer) with richer previewers and more previewing formats
 * Integration of IIIF into image previewer
 
+**Possible mentors**: Alex, Lars
 
 ### Spam filtering and content classification
 
@@ -225,6 +223,7 @@ The project will involve:
   * Editing record's metadata
   * Retrieve search results from the CLI with JSON a response, e.g.: ``zenodo_cli search "The First Black Holes in the Cosmic Dark Ages"`` (prints the JSON response from the server).
 * Write a self-documented CLI in Python, using [click](http://click.pocoo.org/5/) library
+* Optional but recommended - Write a CLI as a generic Invenio-CLI module and configurable to be a service-specific CLI.
 
 **Expected outcome**: A CLI tool which you can install with ``pip install zenodo-cli``. Apart from the technical documentation, the tool will require a detailed user guide with examples.
 
