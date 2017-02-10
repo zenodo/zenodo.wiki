@@ -37,7 +37,7 @@ Your education, work experience, coding skills, education, scientific contributi
 
 All projects from the list require very good knowledge of Python. Previous experience with Flask, Django or other Python web framework is a big plus!. All of the projects require basic knowledge of OOP, relational databases, unless mentioned in **Relevant skills**, then it's treated as strong requirement and good understanding.
 
-All projects from the list involve initial planning and design of the module/feature, coding and execution, and finally documentation. Those have to be accounted for in the proposal.
+All projects from the list involve initial planning and design of the module/feature, coding and writing tests, and finally documentation. Those have to be accounted for in the proposal's **Deliverables**.
 
 ## Researcher Profiles
 
