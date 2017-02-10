@@ -56,15 +56,17 @@ Before you submit a proposal, please make sure you have made the following:
 
 1. Demonstrate your skills by challenging some of the issues on our GitHub repo tagged as [``low-hanging-fruit``](https://github.com/zenodo/zenodo/labels/low-hanging%20fruit).
 
-1. Make contact with us.
+1. Contact us! We want you to discuss your idea with us, see how you attack the problem and how dedicated you are.
 
-### What Zenodo can offer
+### What Zenodo can offer and what we expect
 
-Zenodo is part of our daily jobs, thanks to that we can offer you a high availability of our guidance and mentorship during working hours (8:00-18:00 CEST), and some availability outside and on the weekends. We are researchers, educators and tutors ourselves and we have experience with mentoring interns, students as well as GSoC students. We have dedicated part of our daily jobs time specifically for GSoC mentorship to make this a great learning experience for you.
+Zenodo is part of our daily jobs. Thanks to that we can offer you a high availability of our guidance and mentorship during working hours (8:00-18:00 CEST), and some availability outside and on the weekends. We are researchers, educators and tutors ourselves and we have experience with mentoring interns, students as well as GSoC students. We have dedicated part of our daily jobs-time during GSoC specifically for mentorship, so we can make this a great learning experience for you.
 
-We expect similar dedication you.
+We expect a similar dedication from you.
 
 If you plan on getting any other secret cool internships or side jobs this summer, please don't apply with us. We know that this is a remote job, and you might think you'll be able to pull it off, but trust us, it won't be the same and we'll notice. We promise to take our job seriously. If you don't, you'll just waste a spot for somebody that would have really enjoyed it, and used this opportunity to the fullest.
+
+By participating in GSoC with us, you will not only have a chance to improve your coding skills, but you'll learn a lot about Open Science. If you successfully complete your project, we hope you will stay with us. We can give you tips on how you can continue your journey with Zenodo. Implement a cool service on top of Zenodo? Perhaps code Zenodo as part of a BSc/MSc thesis? Want to use Zenodo data for a cool machine learning research project? Ask away, and we'll be happy to help and guide you further!
 
 # How to contact us
 
