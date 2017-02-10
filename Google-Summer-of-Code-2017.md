@@ -228,6 +228,8 @@ The project will involve:
 
 **Expected outcome**: A CLI tool which you can install with ``pip install zenodo-cli``. Apart from the technical documentation, the tool will require a detailed user guide with examples.
 
+**Possible mentors**: Krzysztof, Lars
+
 # How to submit a proposal
 In this section you will the information on how to write a good proposal. Please read the guidelines carefully. You can use the template included below.
 ## Guidelines
