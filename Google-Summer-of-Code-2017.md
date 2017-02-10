@@ -1,4 +1,11 @@
+# Introduction
+Welcome to Zenodo's Google Summer of Code 2017. On this page you will find all information related to our participation in the program this year.
+
+# Table of Contents
 1. [How to submit a proposal](#how-to-submit-a-proposal)
+  1. [Guidelines](#guidelines)
+  1. [Proposal template](#proposal-template)
+
 1. [Ideas List](#ideas-list)
 
 # How to submit a proposal
