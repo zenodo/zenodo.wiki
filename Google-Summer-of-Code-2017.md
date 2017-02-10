@@ -38,7 +38,7 @@ A production instance of Zenodo lives at [https://zenodo.org](https://zenodo.org
 
 For testing we have setup up a Sandbox server: [https://sandbox.zenodo.org](https://sandbox.zenodo.org). You don't have to worry about spamming Sandbox - information stored there is not propagated anywhere else and we wipe it clean once in a while anyway. **Especially use Sandbox when testing REST API**.
 
-## Communication channels
+## Discussion channels
 
 We do our main chatting and discussions on Gitter: [https://gitter.im/zenodo/zenodo](gitter.im/zenodo/zenodo). Feel free to stop by to say Hi, and mention that you're a GSoC student :)
 
@@ -71,7 +71,7 @@ By participating in GSoC with us, you will not only have a chance to improve you
 
 # How to contact us
 
-The best and recommended way to contact us is to go to our Gitter channel: [https://gitter.im/zenodo/zenodo](gitter.im/zenodo/zenodo)
+The best and recommended way to contact us is to go to our Gitter channel: [https://gitter.im/zenodo/zenodo](https://gitter.im/zenodo/zenodo)
 
 If you have some issues or administrative question, which require private communication you can contact our organization admins Krzysztof (Gitter PM: https://gitter.im/krzysztof email: k.nowak@cern.ch) or Alex (Gitter PM: https://gitter.im/slint , email: a.ioannidis@cern.ch).
 
