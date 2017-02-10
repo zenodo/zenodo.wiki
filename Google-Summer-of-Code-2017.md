@@ -7,7 +7,7 @@ Welcome to Zenodo's Google Summer of Code 2017. On this page you will find all i
 
 1. [How to contact us](#how-to-contact-us)
 
-1. [Ideas List](#ideas-list)
+1. [**Ideas List**](#ideas-list)
   1. [Researcher Profiles](#researcher-profiles)
   1. [Research data metadata extraction](#research-data-metadata-extraction)
   1. [Advanced Data Previewers](#advanced-data-previewers)
