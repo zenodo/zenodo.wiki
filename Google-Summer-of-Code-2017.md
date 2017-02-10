@@ -277,7 +277,7 @@ Your education, work experience, coding skills, education, scientific contributi
   * Roles: Organization Admin, Mentor
   * Gitter: [https://gitter.im/slint](https://gitter.im/slint)
   * Email: k.ioannidis@cern.ch
-* Lars Holm Nielsen
+* Lars Holm Nielsen ![](https://avatars3.githubusercontent.com/u/1698163?v=3&s=80)
   * Roles: Mentor
   * Gitter: [https://gitter.im/lnielsen](https://gitter.im/lnielsen)
   * Email: lars.holm.nielsen@cern.ch
