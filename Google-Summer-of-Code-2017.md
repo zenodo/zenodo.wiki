@@ -46,7 +46,7 @@ Development discussions (other than quick questions on Gitter), should be done o
 
 ## Before you submit a proposal.
 
-### Pre-requisite:
+### Pre-requisites:
 This might be one of the most important sections from this guide, as it describes what we can offer to you as mentors, and what we expect from you during this GSoC. Please read it carefully.
 
 Before you submit a proposal, please make sure you have made the following:
