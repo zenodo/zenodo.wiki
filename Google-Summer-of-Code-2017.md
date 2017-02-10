@@ -97,7 +97,9 @@ Two projects require specialized knowledge of **Machine learning**, **Data analy
 
 We don't expect you to know all of the extra requirements, but basic requirements should be met. And, of course, the more of the extra requirements you already know, the better!
 
-For comparison, the project difficulty span from a 2nd-3rd Semester BSc Computer Science course to an advanced MSc Computer Science course.
+#### Projects difficulty
+
+The project difficulty span from a 2nd-3rd Semester BSc Computer Science (Difficulty: 2.5 - 4) course to an advanced MSc Computer Science course (4.5 - 5.0).
 
 All projects from the list involve:
 
@@ -111,7 +113,7 @@ Those have to be accounted for in the proposal's **Deliverables**.
 
 ### Researcher Profiles
 
-**Difficulty:** 2.5/5
+**Difficulty:** 3/5
 
 **Relevant skills:** Data modeling (OOP, databases), Frontend (Javascript/AngularJS), Search (Elasticsearch DSL), REST API
 
@@ -151,12 +153,16 @@ Some relevant technologies:
 
 
 ### Advanced Data Previewers
-**Difficulty**: 3.5/5
+**Difficulty**: 3-4 / 5 (Depending on the amount of previewers proposed for a Project)
 **Relevant skills**: Strong frontend skills (Javascript, Bootstrap, HTML).
 
 Users can take a peek into the data currently stored on Zenodo without need to download it.
 At the moment only a handful of formats are supported: CSV, PDF, TIFF, PNG, JPG and ZIP.
-It would be great to extend it with more formats (Ipython notebook, geographical metadata previewing, 3D models, Plotting of CSV data), as well as improve our image previewing to support [IIIF](http://iiif.io/), so that large images can be scaled, rotated and cropped. This project requires strong knowledge of JavaScript and may involve using some of the off-shelf tools and libraries.
+It would be great to extend it with more formats (Ipython notebook, geographical metadata previewing, 3D models, Plotting of CSV data), as well as improve our image previewing to support [IIIF](http://iiif.io/), so that large images can be scaled, rotated and cropped.
+
+This project is heavy into Frontend work and requires strong knowledge of JavaScript. Nonetheless, it can involve using mostly some of the off-shelf tools and libraries, with only small JS integration layer.
+
+This project also involves some investigation. In your proposal, feel free to recommend some of the libraries for data previewing you might have found or used elsewhere!
 
 Some more ideas:
 * GitHub Issue on research data previewing: https://github.com/zenodo/zenodo/issues/461
@@ -180,22 +186,25 @@ Some more ideas:
 
 **Relevant skills**: Data modeling (OOP, JSON), Machine Learning (SciKit-learn, NumPy, SciPy, TensorFlow), Data Analysis (NumPy, Matplotlib)
 
-*Note: This is a challenging project, but offering a research flavour!*
+Note: This is a challenging project, but offering a research flavor. *Great for PhD students!*.
 
-Zenodo as many open repositories, will sooner or later will have to face the problem with Spam content.
-The idea of this project is to analyze current Zenodo records metadata (which is public domain - CC0!), and do some basic data analysis to determine whether we can train a classifier of spam records (you can count on us to gather the already labelled spam records). The classifier can be off the shelf open source product, but also a custom implementation of some classifier. Moreover, since this problem can be treated more generally, it would be even better to create a module for general metadata classification and training of the different classifiers and aggregators, e.g.: classification of records by scientific domain, keywords, topics. The result of such classifier would be a small metadata information (JSON).
+Zenodo as many open repositories, will sooner or later will have to face the problem with spam content.
+The idea of this project is to analyze current Zenodo records metadata (which is public domain - CC0), and do some basic data analysis to determine whether we can train a classifier of spam records (you can count on us to help you gather the already labelled spam records on Zenodo). The classifier can be off-the-shelf open source tool, but also a custom implementation of some classifier.
+
+Moreover, since this problem can be treated more generally, it would be even better to create a module for general metadata classification and training of the different classifiers, e.g.: classification of records by scientific domain, abstract similarity, topic similarity. This way, it can be built as a foundation for the paper recommendation system (as well as a spam filter). The result of such classifier would be a small piece of metadata information (JSON), which can then be plugged into our search engine.
 
 **Expected outcome**:
   * Initial data analysis of current Zenodo records based on spam records.
-  * Generic Invenio module implementation of classifier for JSON data input with simple programmatic API and configuration.
+  * Implementation of a Generic Invenio record classifier module for JSON data input with simple programmatic API and configuration.
     * Extendible with classifiers through entry-points.
-  * Infrastructure documentation for running the tool (a Dockerfile), with Celery tasks, notifications, results UI
+  * Classifier can either be run as part of the main Flask application (with Celery tasks to off-load the main application from the heavy computation), or a stand-alone service with REST API.
+  * Infrastructure documentation for running the tool (a Dockerfile), with tasks, notifications, results UI
 
 **Possible mentors**: Alex, Krzysztof
 
 ### Zenodo CLI
 
-**Difficulty**: 3/5
+**Difficulty**: 2.5/5
 
 **Relevant skills**: REST API, Data modeling (OOP, CLI design)
 
