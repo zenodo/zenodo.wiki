@@ -10,7 +10,7 @@ If you find any information missing, let us know and we'll add it here.
 
 1. [General Information](#general-information)
     1. [Code and documentation](#code-and-documentation)
-    1. [Production and QA instances](#produciton-and-qa-instances)
+    1. [Production and QA instances](#production-and-qa-instances)
     1. [Discussion channels](#discussion-channels)
     1. [Before you submit a proposal](#before-you-submit-a-proposal)
     1. [What we can offer and what we expect](#what-we-can-offer-and-what-we-expect)
