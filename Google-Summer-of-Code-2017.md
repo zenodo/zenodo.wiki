@@ -285,3 +285,10 @@ Your education, work experience, coding skills, education, scientific contributi
   * Roles: Mentor
   * Gitter: [https://gitter.im/jbenito3](https://gitter.im/jbenito3)
   * Email: jose.benito.gonzalez@cern.ch
+
+|   |   |   |   |   |
+|---|---|---|---|---|
+| ![](https://avatars3.githubusercontent.com/u/1698163?v=3&s=80) | Mentor | Lars Holm Nielsen  | Gitter: [https://gitter.im/lnielsen](https://gitter.im/lnielsen) | Email: lars.holm.nielsen@cern.ch |
+| ![](https://avatars3.githubusercontent.com/u/1698163?v=3&s=80) | Mentor | Lars Holm Nielsen  | Gitter: [https://gitter.im/lnielsen](https://gitter.im/lnielsen) | Email: lars.holm.nielsen@cern.ch |
+| ![](https://avatars3.githubusercontent.com/u/1698163?v=3&s=80) | Mentor | Lars Holm Nielsen  | Gitter: [https://gitter.im/lnielsen](https://gitter.im/lnielsen) | Email: lars.holm.nielsen@cern.ch |
+| ![](https://avatars3.githubusercontent.com/u/1698163?v=3&s=80) | Mentor | Lars Holm Nielsen  | Gitter: [https://gitter.im/lnielsen](https://gitter.im/lnielsen) | Email: lars.holm.nielsen@cern.ch |
