@@ -3,6 +3,8 @@ Welcome to Zenodo's Google Summer of Code 2017. On this page you will find all i
 
 # Table of Contents
 
+1. [General Information](#general-information)
+
 1. [Ideas List](#ideas-list)
   1. [Researcher Profiles](#researcher-profiles)
   1. [Research data metadata extraction](#research-data-metadata-extraction)
