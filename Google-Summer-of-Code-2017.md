@@ -27,9 +27,11 @@ Zenodo's main code lives on GitHub repository [https://github.com/zenodo/zenodo]
 
 The developer documentation can be found at [http://zenodo.readthedocs.io](http://zenodo.readthedocs.io). It contains a getting started guide on how to setup up Zenodo locally. Contact us if you get stuck.
 
-Zenodo is largely based on Invenio, a generic digital library platform, also created and developed by CERN (and now, also many other institutes). Most of the projects will involve adding something to an already exisiting Invenio module, or creating a new Invenio module, and then writing an integration layer on Zenodo.
+Zenodo is largely based on Invenio, a general purpose digital library software, initially created and developed by CERN, and now with many other scientific institutes worldwide. Most of the projects will involve adding something to an already existing Invenio module (or creating a new one), and then writing an integration layer in Zenodo.
 
-To get familiar with Invenio, please take a look at [http://invenio.readthedocs.io](http://invenio.readthedocs.io). Because Invenio is used by so many libraries and institutes worldwide it was designed in a highly modular fashion, and each module is a separate repository (you can think of them as plugins, or extensions), installed with pip. You can find the full collection of Invenio repositories at [https://github.com/inveniosoftware](https://github.com/inveniosoftware). Invenio modules are named like "Ivenio-Foo". To see what modules Zenodo is using, just take a look at Zenodo's ``setup.py`` list [here](https://github.com/zenodo/zenodo/blob/master/setup.py#L100-L138).
+To get familiar with Invenio, please take a look at [http://invenio.readthedocs.io](http://invenio.readthedocs.io). Because Invenio is used by so many libraries and institutes worldwide it was designed in a highly modular fashion, with each module being a separate repository installed with pip. You can think of them as plugins, or extensions.
+
+You can find the full collection of Invenio modules at [https://github.com/inveniosoftware](https://github.com/inveniosoftware). Invenio modules are named like "Ivenio-Foo". To see what modules Zenodo is using, just take a look at Zenodo's ``setup.py`` list [here](https://github.com/zenodo/zenodo/blob/master/setup.py#L100-L138).
 
 ### Production and Test instances
 
@@ -149,20 +151,25 @@ The idea of this project is to analyze current Zenodo records metadata (which is
 
 **Relevant skills**: REST API, Data modeling (OOP, CLI design)
 
-There are two ways to get content into Zenodo - either by using the web interface, or by writing up a script (or user curl) which will call our REST API (see the REST API documentation here: https://zenodo.org/dev). Web interface is quite easy, but inefficient for large number of files or uploading multiple records at the same time. REST API is powerful, but requires some scripting knowledge. A perfect solution would be to create a simple Zenodo command line interface tool, which will allow users to perform batch operations, upload data directly from machines without graphical interface (e.g. servers), or upload huge dataset (hundreds of Gigabytes) by leaving the script running on a Tmux session instead of keeping the browser window alive. All of that would come without the need to know the REST API, or any scripting, only short help on the tool itself.
+There are two ways to get content into Zenodo - using the web interface or by writing a script (or use curl) which will call our REST API (see the REST API documentation here: https://zenodo.org/dev). Web interface way is quite easy, but can be cumbersome for large files or uploading multiple records at the same time. REST API is powerful, but requires programming knowledge or CURL and Bash skills.
+
+A perfect solution would be to create a simple Zenodo command line interface tool, which will allow users to perform batch operations without the need for any programming or scripting knowledge.
+Users would be able to upload data directly from remote machines without graphical interface (e.g. servers), or upload huge datasets (hundreds of Gigabytes) by leaving the script running on a Tmux session instead of keeping the browser window alive for several days. All of that would come without the need to know the REST API, or any scripting, only reading up on the help of the tool itself.
+
+NOTE: This projects requires almost no coding on the main Zenodo repository. Instead, it's a stand-alone application which will talk with Zenodo's REST API. Nonetheless, it will have to follow the coding guidelines and coding style of our main codebase.
 
 The project will involve:
-* Reading and testing and very good understanding of Zenodo [REST API](https://zenodo.org/dev)
-  * You can use our [Sandbox](https://sandbox.zenodo.org/) instance for testing!
-* Propose a nice, clean CLI instructions for common actions such as:
+* Reading, testing and very good understanding of Zenodo [REST API](https://zenodo.org/dev)
+  * **Use our [Sandbox](https://sandbox.zenodo.org/) instance for testing!**
+* Propose a clean set CLI instructions for common actions such as:
   * CRUD operations on a deposit
-  * Uploading of files to the deposit
-  * Publishing records
+  * Files upload
+  * Record publishing
   * Editing record's metadata
-  * Search from the CLI with JSON response, e.g.: ``zenodo_cli search "Higgs Boson"``
+  * Retrieve search results from the CLI with JSON a response, e.g.: ``zenodo_cli search "The First Black Holes in the Cosmic Dark Ages"`` (prints the JSON response from the server).
 * Write a self-documented CLI in Python, using [click](http://click.pocoo.org/5/) library
 
-**Expected outcome**: A CLI tool which you can install with ``pip install zenodo-cli``. Detailed usage guide with documentation.
+**Expected outcome**: A CLI tool which you can install with ``pip install zenodo-cli``. Apart from the technical documentation, the tool will require a detailed user guide with examples.
 
 # How to submit a proposal
 In this section you will the information on how to write a good proposal. Please read the guidelines carefully. You can use the template included below.
