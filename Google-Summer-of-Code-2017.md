@@ -91,11 +91,13 @@ All of the projects require good knowledge of **Object Oriented Programming** an
 
 Most projects require some basic knowledge of **Elasticsearch** and asynchronous tasks (**Celery**) and some basic Frontend skills (**AngularJS**, **Javascript**, **HTML+Bootstrap**).
 
-Some projects of the projects also require some code design skills (either REST API design, class structure design or JSON Schema design).
+Some of the projects also require some code/API design skills, either REST API design, class structure design or JSON Schema design.
 
 Two projects require specialized knowledge of **Machine learning**, **Data analysis** and the corresponding Python tools (**Scikit-learn**, **NumPy**, **Matplotlib** and others).
 
 We don't expect you to know all of the extra requirements, but basic requirements should be met. And, of course, the more of the extra requirements you already know, the better!
+
+For comparison, the project difficulty span from a 2nd-3rd Semester BSc Computer Science course to an advanced MSc Computer Science course.
 
 All projects from the list involve:
 
