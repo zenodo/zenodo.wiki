@@ -5,6 +5,8 @@ Welcome to Zenodo's Google Summer of Code 2017. On this page you will find all i
 
 1. [General Information](#general-information)
 
+1. [How to contact us](#how-to-contact-us)
+
 1. [Ideas List](#ideas-list)
   1. [Researcher Profiles](#researcher-profiles)
   1. [Research data metadata extraction](#research-data-metadata-extraction)
@@ -15,8 +17,6 @@ Welcome to Zenodo's Google Summer of Code 2017. On this page you will find all i
 1. [How to submit a proposal](#how-to-submit-a-proposal)
   1. [Guidelines](#guidelines)
   1. [Proposal template](#proposal-template)
-
-1. [Contact](#contact)
 
 # General Information
 
@@ -41,7 +41,13 @@ For testing out we have a special sandbox server: [https://sandbox.zenodo.org](h
 
 We do our main chatting and discussions on Gitter: [https://gitter.im/zenodo/zenodo](gitter.im/zenodo/zenodo). Feel free to stop by to say Hi, and mention that you're a GSoC student :)
 
-Development discussions (other than quick questions on Gitter), should be done on GitHub Issues [https://github.com/zenodo/zenodo/issues](https://github.com/zenodo/zenodo/issues). Gitter is great for rapid chat, but not so good for big dicussions, planning of searching chat history.
+Development discussions (other than quick questions on Gitter), should be done on GitHub Issues [https://github.com/zenodo/zenodo/issues](https://github.com/zenodo/zenodo/issues). Gitter is great for rapid chat, but not so good for big discussions, planning of searching chat history.
+
+# How to contact us
+
+The best and recommended way to contact us is to go to our Gitter channel:[https://github.com/zenodo/zenodo/issues](https://github.com/zenodo/zenodo/issues)
+
+If you have some issues which require private communication, contact our main organization admin Krzysztof Nowak (Gitter PM: https://gitter.im/krzysztof , Email: k.nowak@cern.ch). If you don't get a reply within 
 
 # Ideas List
 
