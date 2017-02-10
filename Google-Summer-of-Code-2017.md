@@ -1,9 +1,10 @@
 # Introduction
 
-Welcome to Zenodo's Google Summer of Code 2017. On this page you will find all
-necessary information related to GSoC and getting started with Zenodo. If you
-find any information missing, let us know and we'll include it.
+Welcome to Zenodo's Google Summer of Code 2017!
 
+Thank you for taking the first step to make Science more Open!
+On this wiki you will find all necessary information related to GSoC and getting started with Zenodo.
+If you find any information missing, let us know and we'll add it here.
 
 # Table of Contents
 
@@ -20,7 +21,6 @@ find any information missing, let us know and we'll include it.
     1. [Proposal template](#proposal-template)
 1. [Mentors](#mentors)
 
-
 # General Information
 
 ## Code and documentation
@@ -29,9 +29,9 @@ Zenodo's main code lives on the GitHub repository
 [https://github.com/zenodo/zenodo](https://github.com/zenodo/zenodo).
 
 The developer documentation can be found at
-[http://zenodo.readthedocs.io](http://zenodo.readthedocs.io). It contains a
-getting started guide on how to setup Zenodo locally. Don't hesitate to contact
-us if you get stuck.
+[http://zenodo.readthedocs.io](http://zenodo.readthedocs.io).
+It contains a getting started guide on how to setup Zenodo locally.
+Don't hesitate to contact us if you get stuck.
 
 Zenodo is largely based on Invenio, a general purpose digital library software,
 initially created and developed at CERN, and nowadays in collaboration with many
@@ -51,14 +51,13 @@ Invenio modules follow the naming convention "Invenio-<Foo>". To see what
 modules Zenodo is using, just take a look at Zenodo's ``setup.py`` list
 [here](https://github.com/zenodo/zenodo/blob/master/setup.py#L100-L138).
 
-
 ## Production and Test instances
 
 A production instance of Zenodo lives at
 [https://zenodo.org](https://zenodo.org). Feel free to create an account and
 publish any papers, thesis or any scientific output you might have, but **don't
-create "Test" records here**. This is a production instance, and every time you
-publish a test record, we register a
+create test records here**. This is a production instance, and every time you
+publish a record, we register a
 [DOI](https://en.wikipedia.org/wiki/Digital_object_identifier). It's the real
 deal.
 
@@ -67,7 +66,6 @@ For testing we have setup up a Sandbox server:
 worry about spamming Sandbox - information stored there is not propagated
 anywhere else and we wipe it clean once in a while anyway. **Especially use
 Sandbox when testing the REST API**.
-
 
 ## Discussion channels
 
@@ -80,7 +78,6 @@ on GitHub Issues
 [https://github.com/zenodo/zenodo/issues](https://github.com/zenodo/zenodo/issues).
 Gitter is great for rapid chat, but not so good for big discussions, planning of
 searching chat history.
-
 
 ## Before you submit a proposal
 
@@ -100,7 +97,6 @@ Before you submit a proposal, please make sure you have completed the following:
    [``low-hanging-fruit``](https://github.com/zenodo/zenodo/labels/low-hanging%20fruit).
 1. Contact us! We want you to discuss your project idea with us, see how you
    attack the problem and how dedicated you are.
-
 
 ### What Zenodo can offer and what we expect
 
@@ -129,7 +125,6 @@ service on top of Zenodo? Perhaps code Zenodo as part of a BSc/MSc thesis? Want
 to use Zenodo data for a cool machine learning or other research project? Ask
 away, and we'll be happy to help and guide you further!
 
-
 # How to contact us
 
 The best and recommended way to contact us is to go to our Gitter channel:
@@ -147,7 +142,6 @@ to help you faster.
 Finally, for general questions about Zenodo you can also write an email to
 info@zenodo.org, but it's recommended that you use any of the previous methods.
 
-
 # Ideas List
 
 #### Basic requirements:
@@ -159,7 +153,6 @@ plus!
 All of the projects require good knowledge of **Object Oriented Programming**
 and **relational databases** (knowledge of PostgreSQL and SQLAlchemy is also a
 big plus!)
-
 
 #### Extra requirements:
 
@@ -178,7 +171,6 @@ We don't expect you to know all of the extra requirements, but basic
 requirements should be met. And, of course, the more of the extra requirements
 you already know, the better!
 
-
 #### Project difficulty
 
 The project difficulty span from a 2nd-5th Semester BSc Computer Science course
@@ -193,17 +185,19 @@ All projects from the list involve:
 
 Those have to be accounted for in the proposal's **Deliverables**.
 
-
 ## Ideas:
 
 ### Researcher Profiles
+
+**Description**: *Implement a public profile pages module for Zenodo users,
+so they can share their most recent work, include their bio and follow other researchers.*
 
 **Difficulty:** 3/5
 
 **Relevant skills:** Data modeling (OOP, databases), Frontend
 (Javascript/AngularJS), Search (Elasticsearch DSL), REST API
 
-Currently Zenodo does not offer any public pages for the researchers to showcase
+**Long description**: Currently Zenodo does not offer any public pages for the researchers to showcase
 their work. We would like to build something simple (similar to GitHub user
 profiles), and relevant to readers. Prior to taking on this project we encourage
 you to look for other research/work social sites (GitHub, Orcid.org,
@@ -229,6 +223,8 @@ REST API endpoint allowing to query for researcher profiles.
 
 
 ### Research data metadata extraction
+
+**Description**: *A module capable of extracting metadata from a variety of research data formats. Generic and extendable by a variety of format-specific "extractors".*
 
 **Difficulty**: 4.5/5
 
@@ -267,6 +263,8 @@ Some relevant technologies:
 
 
 ### Advanced Data Previewers
+
+**Description**: *Enhance Zenodo's in-browser data previeving plugins with more formats and a powerful image-previewing standard IIIF*
 
 **Difficulty**: 3-4/5 (Depending on the amount of previewers proposed for a
 Project)
@@ -312,13 +310,14 @@ Some more ideas:
 
 ### Spam filtering and content classification
 
+**Description**: *A module for Record metadata analysis, capable of training and then classifying records based on Spam/Non-Spam label as well as domain-specific labels.*
+
 **Difficulty**: 5/5
 
 **Relevant skills**: Data modeling (OOP, JSON), Machine Learning (SciKit-learn,
 NumPy, SciPy, TensorFlow), Data Analysis (NumPy, Matplotlib)
 
-**Note: This is a challenging project, but offering a research flavor. Great for
-PhD students!**.
+> Note: This is a challenging project but offering a research flavour! Great for MSc/PhD students!
 
 Zenodo as many open repositories, will sooner or later have to face the problem
 of spam content. The idea of this project is to analyze current Zenodo records
@@ -357,21 +356,22 @@ then be plugged into our search engine.
 
 **Relevant skills**: REST API, Data modeling (OOP, CLI design)
 
-There are two ways to get content into Zenodo - using the web interface or by
-writing a script (or use curl) which will call our REST API (see the REST API
-documentation here: https://zenodo.org/dev). Web interface way is quite easy,
-but can be cumbersome for large files or uploading multiple records at the same
+**Description**: *A stand alone CLI application, wrapping Zenodo REST API calls with clean and easy to use command line tool.*
+
+There are two ways to get content into Zenodo - using the web interface, or by
+writing a script (or ``curl``) which will call our REST API (see the Zenodo REST API
+documentation here: https://zenodo.org/dev). Web interface way is quite easy to use,
+but can be cumbersome for large files or for uploading multiple records at the same
 time. REST API is powerful, but requires programming knowledge or CURL and Bash
 skills.
 
 A perfect solution would be to create a simple Zenodo command line interface
 tool, which will allow users to perform batch operations without the need for
-any programming or scripting knowledge. Users would be able to upload data
-directly from remote machines without graphical interface (e.g. servers), or
-upload huge datasets (hundreds of Gigabytes) by leaving the script running on a
-Tmux session instead of keeping the browser window alive for several days. All
-of that would come without the need to know the REST API, or any scripting, only
-reading up on the help of the tool itself.
+any programming or scripting knowledge. This way users will be able to upload data
+directly from remote machines without graphical interface, or
+upload huge datasets by leaving the CLI tool running on a
+``tmux`` session instead of keeping the browser window alive for days. All of that
+would come without the need to know and understand the REST API or any scripting language.
 
 > NOTE: This projects requires almost no coding on the main Zenodo repository.
 Instead, it's a stand-alone application which will talk with Zenodo's REST API.
