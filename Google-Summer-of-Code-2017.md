@@ -9,6 +9,11 @@ If you find any information missing, let us know and we'll add it here.
 # Table of Contents
 
 1. [General Information](#general-information)
+    1. [Code and documentation](#code-and-documentation)
+    1. [Production and QA instances](#produciton-and-qa-instances)
+    1. [Discussion channels](#discussion-channels)
+    1. [Before you submit a proposal](#before-you-submit-a-proposal)
+    1. [What we can offer and what we expect](#what-we-can-offer-and-what-we-expect)
 1. [How to contact us](#how-to-contact-us)
 1. [**Ideas List**](#ideas-list)
     1. [Researcher Profiles](#researcher-profiles)
@@ -51,7 +56,7 @@ Invenio modules follow the naming convention "Invenio-<Foo>". To see what
 modules Zenodo is using, just take a look at Zenodo's ``setup.py`` list
 [here](https://github.com/zenodo/zenodo/blob/master/setup.py#L100-L138).
 
-## Production and Test instances
+## Production and QA instances
 
 A production instance of Zenodo lives at
 [https://zenodo.org](https://zenodo.org). Feel free to create an account and
@@ -63,42 +68,41 @@ deal.
 
 For testing we have setup up a Sandbox server:
 [https://sandbox.zenodo.org](https://sandbox.zenodo.org). You don't have to
-worry about spamming Sandbox - information stored there is not propagated
-anywhere else and we wipe it clean once in a while anyway. **Especially use
-Sandbox when testing the REST API**.
+worry about spamming Sandbox - information stored there stays there and we wipe it clean once in a while anyway.
+**Especially use Sandbox when testing the REST API!** - It's not fun to remove a thousand "Test" records ;)
 
 ## Discussion channels
 
-We do our main chatting and discussions on Gitter:
+We do our general chatting, troubleshooting and help on Gitter:
 [https://gitter.im/zenodo/zenodo](gitter.im/zenodo/zenodo). Feel free to stop by
 to say Hi, and mention that you're a GSoC student :)
 
-Development discussions (other than quick questions on Gitter), should be done
-on GitHub Issues
-[https://github.com/zenodo/zenodo/issues](https://github.com/zenodo/zenodo/issues).
-Gitter is great for rapid chat, but not so good for big discussions, planning of
-searching chat history.
+Formal development discussions should be done as part of a GitHub Issues
+[https://github.com/zenodo/zenodo/issues](https://github.com/zenodo/zenodo/issues), or inside pull requests.
+Gitter is great for quick updates, but not so good for long discussions or searching chat history.
 
 ## Before you submit a proposal
 
-This might be one of the most important sections from this guide, as it
-describes how to successfully apply with us, what we can offer to you as
-mentors, and what we expect from you during this GSoC. Please read it carefully,
-it's crucial to your application's success!
+The next two sections might be the most important sections from this guide, as they
+describe how to successfully apply with us, what we can offer to you as
+mentors, and what we expect from you during this GSoC. Please read them carefully.
+It's *crucial* to your project's success!
 
 Before you submit a proposal, please make sure you have completed the following:
 
-1. Install Zenodo locally, load the demo records and play around.
+1. Install Zenodo locally, load the demo records and play around with the system to get the feeling on how it works and what it offers to users.
 1. Get familiar with the Zenodo source code. Zenodo is based on Invenio
-   framework. Most of your code will end up being an Invenio module, with a
-   small layer of Zenodo code on top of it.
+   framework - in many places you will see something like ``from invenio_foobar import bazbar, spam, eggs``.
+   Go to the appropriate Invenio module to check out what it actually does.
+   Most of your code will end up being an Invenio module, with a small layer of Zenodo code on top of it.
+   You can find more on Zenodo/Invenio codebases in the [Code and documentation](#code-and-documentation) section above.
 1. Demonstrate your skills by challenging some of the issues on our GitHub
    repository tagged as
    [``low-hanging-fruit``](https://github.com/zenodo/zenodo/labels/low-hanging%20fruit).
-1. Contact us! We want you to discuss your project idea with us, see how you
-   attack the problem and how dedicated you are.
+1. Contact us! We want you to discuss your project idea with us and see how you
+   would attack the problem!
 
-### What Zenodo can offer and what we expect
+## What we can offer and what we expect
 
 Zenodo is part of our daily jobs. Thanks to that we can offer you a high
 availability of our guidance and mentorship during working hours (8:00-18:00
@@ -113,21 +117,26 @@ We expect a similar dedication from you.
 If you plan on getting any other secret cool internships or side jobs this
 summer, please don't apply with us. We know that this is a remote job, and you
 might think you'll be able to pull it off, but trust us, it won't be the same
-and we'll notice... We promise to take our job seriously, if you don't, you'll
-just waste a spot for somebody that would have really enjoyed it, and used this
-opportunity to the fullest.
+and we'll notice... Even the easiest of the projects here require full-time-job kind of dedication,
+if you don't give it that, you'll be at a very high risk of failing.
+We promise to take our role seriously, if you don't, you'll waste a spot
+for somebody that would have taken this opportunity to the fullest.
 
-By participating in GSoC with us, you will not only have a chance to improve
-your coding skills, but you'll learn a lot about Open Science. If you
-successfully complete your project, we hope you will stay with us. We can give
-you tips on how you can continue your journey with Zenodo. Implement a cool
+By participating in GSoC with us, you will not only have a chance to greatly improve
+your coding skills, but you'll learn a lot about Open Science.
+Our goal is to put all of the accepted projects into production at the end or shortly after GSoC.
+This means that your work will have a direct impact on the progress of Open Science,
+and the work of thousands of scientists and researchers using Zenodo today!
+
+If you successfully complete your project, we hope you will stay with us. We can give
+you tips on how you can continue your journey with Zenodo. Have an idea for a cool
 service on top of Zenodo? Perhaps code Zenodo as part of a BSc/MSc thesis? Want
 to use Zenodo data for a cool machine learning or other research project? Ask
 away, and we'll be happy to help and guide you further!
 
 # How to contact us
 
-The best and recommended way to contact us is to go to our Gitter channel:
+The best and most recommended way to contact us is by talking to on our public Gitter channel:
 [https://gitter.im/zenodo/zenodo](https://gitter.im/zenodo/zenodo)
 
 If you have some issues or administrative questions, which require private
@@ -136,11 +145,11 @@ https://gitter.im/krzysztof, k.nowak@cern.ch) or Alex (Gitter PM:
 https://gitter.im/slint, a.ioannidis@cern.ch).
 
 For questions regarding problems with setting up you development environment or
-project ideas use our main Gitter channel, this way the whole team can pitch-in
-to help you faster.
+you would like to discuss a project idea use our main Gitter channel,
+this way the whole team can pitch-in to help you faster.
 
 Finally, for general questions about Zenodo you can also write an email to
-info@zenodo.org, but it's recommended that you use any of the previous methods.
+info@zenodo.org, but it's highly recommended that you use any of the previous methods.
 
 # Ideas List
 
@@ -232,7 +241,7 @@ REST API endpoint allowing to query for researcher profiles.
 DSL), Apache Tika, Simple Data Visualization (Matplotlib)
 
 Data stored on Zenodo would have very little meaning if it wasn't for the
-metadata. Metadata is simply data that describes the data (so meta!). At the
+metadata. Metadata is simply data which describes other data (so meta!). At the
 moment when you upload a paper, dataset or software to Zenodo, you are required
 to provide some basic metadata on the content. This is provided by the user, but
 perhaps we could let the data speak for itself! The basic idea of this project
@@ -477,8 +486,8 @@ Plan of work, milestones, deadlines, draft of the idea and proposed solution.
 
 ##### Related Work:
 
-Hey, I did something similar in the past! Also, I have successfully harvested the following Zenodo
-low hanging fruits:
+Hey, I did something similar in the past! Also, I harvested the following Zenodo
+``low-hanging-fruits``:
 
 * URL to PR or Issue
 * URL to PR or Issue
