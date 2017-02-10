@@ -20,9 +20,7 @@ Welcome to Zenodo's Google Summer of Code 2017. On this page you will find all i
 
 # General Information
 
-## Useful links
-
-### Code and documentation
+## Code and documentation
 Zenodo's main code lives on GitHub repository [https://github.com/zenodo/zenodo](https://github.com/zenodo/zenodo).
 
 The developer documentation can be found at [http://zenodo.readthedocs.io](http://zenodo.readthedocs.io). It contains a getting started guide on how to setup up Zenodo locally. Contact us if you get stuck.
@@ -33,17 +31,40 @@ To get familiar with Invenio, please take a look at [http://invenio.readthedocs.
 
 You can find the full collection of Invenio modules at [https://github.com/inveniosoftware](https://github.com/inveniosoftware). Invenio modules are named like "Ivenio-Foo". To see what modules Zenodo is using, just take a look at Zenodo's ``setup.py`` list [here](https://github.com/zenodo/zenodo/blob/master/setup.py#L100-L138).
 
-### Production and Test instances
+## Production and Test instances
 
 A production instance of Zenodo lives at [https://zenodo.org](https://zenodo.org). Feel free to create an account and publish any papers, thesis or any scientific output you might have, but **don't create "Test" records here**. This is a production instance, and every time you publish a test record, we register a [DOI](https://en.wikipedia.org/wiki/Digital_object_identifier). It's the real deal.
 
 For testing out we have a special sandbox server: [https://sandbox.zenodo.org](https://sandbox.zenodo.org). You don't have to worry about spamming Sandbox, information stored there is not propagated anywhere and we wipe it clean once in a while anyway. For testing REST API, also use out Sandbox server.
 
-### Communication channels
+## Communication channels
 
 We do our main chatting and discussions on Gitter: [https://gitter.im/zenodo/zenodo](gitter.im/zenodo/zenodo). Feel free to stop by to say Hi, and mention that you're a GSoC student :)
 
 Development discussions (other than quick questions on Gitter), should be done on GitHub Issues [https://github.com/zenodo/zenodo/issues](https://github.com/zenodo/zenodo/issues). Gitter is great for rapid chat, but not so good for big discussions, planning of searching chat history.
+
+## Before you submit a proposal.
+
+### Pre-requisite:
+This might be one of the most important sections from this guide, as it describes what we can offer to you as mentors, and what we expect from you during this GSoC. Please read it carefully.
+
+Before you submit a proposal, please make sure you have made the following:
+
+1. Install Zenodo locally, load the demo records and play around.
+
+1. Get familiar with the Zenodo source code. Zenodo is based on Invenio framework. Most of your code will end up being an Invenio module, with a small layer of Zenodo code on top of it.
+
+1. Demonstrate your skills by challenging some of the issues on our GitHub repo tagged as [``low-hanging-fruit``](https://github.com/zenodo/zenodo/labels/low-hanging%20fruit).
+
+1. Make contact with us.
+
+### What Zenodo can offer
+
+Zenodo is part of our daily jobs, thanks to that we can offer you a high availability of our guidance and mentorship during working hours (8:00-18:00 CEST), and some availability outside and on the weekends. We are researchers, educators and tutors ourselves and we have experience with mentoring interns, students as well as GSoC students. We have dedicated part of our daily jobs time specifically for GSoC mentorship to make this a great learning experience for you.
+
+We expect similar dedication you.
+
+If you plan on getting any other secret cool internships or side jobs this summer, please don't apply with us. We know that this is a remote job, and you might think you'll be able to pull it off, but trust us, it won't be the same and we'll notice. We promise to take our job seriously. If you don't, you'll just waste a spot for somebody that would have really enjoyed it, and used this opportunity to the fullest.
 
 # How to contact us
 
