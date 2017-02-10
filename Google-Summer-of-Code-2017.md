@@ -36,7 +36,7 @@ You can find the full collection of Invenio modules at [https://github.com/inven
 
 A production instance of Zenodo lives at [https://zenodo.org](https://zenodo.org). Feel free to create an account and publish any papers, thesis or any scientific output you might have, but **don't create "Test" records here**. This is a production instance, and every time you publish a test record, we register a [DOI](https://en.wikipedia.org/wiki/Digital_object_identifier). It's the real deal.
 
-For testing out we have a special sandbox server: [https://sandbox.zenodo.org](https://sandbox.zenodo.org). You don't have to worry about spamming Sandbox, information stored there is not propagated anywhere and we wipe it clean once in a while anyway. For testing REST API, also use out Sandbox server.
+For testing we have setup up a Sandbox server: [https://sandbox.zenodo.org](https://sandbox.zenodo.org). You don't have to worry about spamming Sandbox - information stored there is not propagated anywhere else and we wipe it clean once in a while anyway. **Especially use Sandbox when testing REST API**.
 
 ## Communication channels
 
