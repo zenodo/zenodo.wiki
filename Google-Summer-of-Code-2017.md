@@ -20,6 +20,29 @@ Welcome to Zenodo's Google Summer of Code 2017. On this page you will find all i
 
 # General Information
 
+## Useful links
+
+### Code and documentation
+Zenodo's main code lives on GitHub repository [https://github.com/zenodo/zenodo](https://github.com/zenodo/zenodo).
+
+The developer documentation can be found at [http://zenodo.readthedocs.io](http://zenodo.readthedocs.io). It contains a getting started guide on how to setup up Zenodo locally. Contact us if you get stuck.
+
+Zenodo is largely based on Invenio, a generic digital library platform, also created and developed by CERN (and now, also many other institutes). Most of the projects will involve adding something to an already exisiting Invenio module, or creating a new Invenio module, and then writing an integration layer on Zenodo.
+
+To get familiar with Invenio, please take a look at [http://invenio.readthedocs.io](http://invenio.readthedocs.io). Because Invenio is used by so many libraries and institutes worldwide it was designed in a highly modular fashion, and each module is a separate repository (you can think of them as plugins, or extensions), installed with pip. You can find the full collection of Invenio repositories at [https://github.com/inveniosoftware](https://github.com/inveniosoftware). Invenio modules are named like "Ivenio-Foo". To see what modules Zenodo is using, just take a look at Zenodo's ``setup.py`` list [here](https://github.com/zenodo/zenodo/blob/master/setup.py#L100-L138).
+
+### Production and Test instances
+
+A production instance of Zenodo lives at [https://zenodo.org](https://zenodo.org). Feel free to create an account and publish any papers, thesis or any scientific output you might have, but **don't create "Test" records here**. This is a production instance, and every time you publish a test record, we register a [DOI](https://en.wikipedia.org/wiki/Digital_object_identifier). It's the real deal.
+
+For testing out we have a special sandbox server: [https://sandbox.zenodo.org](https://sandbox.zenodo.org). You don't have to worry about spamming Sandbox, information stored there is not propagated anywhere and we wipe it clean once in a while anyway. For testing REST API, also use out Sandbox server.
+
+### Communication channels
+
+We do our main chatting and discussions on Gitter: [https://gitter.im/zenodo/zenodo](gitter.im/zenodo/zenodo). Feel free to stop by to say Hi, and mention that you're a GSoC student :)
+
+Development discussions (other than quick questions on Gitter), should be done on GitHub Issues [https://github.com/zenodo/zenodo/issues](https://github.com/zenodo/zenodo/issues). Gitter is great for rapid chat, but not so good for big dicussions, planning of searching chat history.
+
 # Ideas List
 
 All projects from the list require very good knowledge of Python. Previous experience with Flask, Django or other Python web framework is a big plus!. All of the projects require basic knowledge of OOP, relational databases, unless mentioned in **Relevant skills**, then it's treated as strong requirement and good understanding.
