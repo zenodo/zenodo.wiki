@@ -81,19 +81,21 @@ Finally, for general questions about Zenodo you can also write an email to info@
 
 # Ideas List
 
-## Pre-requisites:
-
-#### Required technical skills:
+#### Basic requirements:
 
 All projects from the list require very good knowledge of **Python**. Previous experience with **Flask**, **Django** or other Python web framework is a big plus!.
-All of the projects require good knowledge of **Object Oriented Programming**, **relational databases** (knowledge of PostgreSQL, SQLAlchemy is a big plus!).
 
-#### Extra skills:
+All of the projects require good knowledge of **Object Oriented Programming** and **relational databases** (knowledge of PostgreSQL, SQLAlchemy is a big plus!).
+
+#### Extra requirements:
 
 Most projects require some basic knowledge of **Elasticsearch** and asynchronous tasks (**Celery**) and some basic Frontend skills (**AngularJS**, **Javascript**, **HTML+Bootstrap**).
+
+Some projects of the projects also require some code design skills (either REST API design, class structure design or JSON Schema design).
+
 Two projects require specialized knowledge of **Machine learning**, **Data analysis** and the corresponding Python tools (**Scikit-learn**, **NumPy**, **Matplotlib** and others).
 
-We don't expect you to know all of them apart from the Required ones (many of the Extra skills are project-specific), but the more you know, of course, the better!
+We don't expect you to know all of the extra requirements, but basic requirements should be met. And, of course, the more of the extra requirements you already know, the better!
 
 All projects from the list involve:
 
