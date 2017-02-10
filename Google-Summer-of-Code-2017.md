@@ -47,7 +47,7 @@ Development discussions (other than quick questions on Gitter), should be done o
 
 The best and recommended way to contact us is to go to our Gitter channel:[https://github.com/zenodo/zenodo/issues](https://github.com/zenodo/zenodo/issues)
 
-If you have some issues which require private communication, contact our main organization admin Krzysztof Nowak (Gitter PM: https://gitter.im/krzysztof , Email: k.nowak@cern.ch). If you don't get a reply within 
+If you have some issues which require private communication, contact our main organization admin Krzysztof Nowak (Gitter PM: https://gitter.im/krzysztof , Email: k.nowak@cern.ch).
 
 # Ideas List
 
