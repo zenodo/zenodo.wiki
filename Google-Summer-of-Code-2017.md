@@ -477,8 +477,8 @@ Plan of work, milestones, deadlines, draft of the idea and proposed solution.
 
 ##### Related Work:
 
-Hey, I did something similar in the past! Also, I harvested the following Zenodo
-``low-hanging-fruits``:
+Hey, I did something similar in the past! Also, I have successfully harvested the following Zenodo
+low hanging fruits:
 
 * URL to PR or Issue
 * URL to PR or Issue
