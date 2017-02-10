@@ -271,7 +271,7 @@ Your education, work experience, coding skills, education, scientific contributi
 
 |   | Name | Roles | Gitter | Email |
 |---|---|---|---|---|
-| <img href="https://avatars1.githubusercontent.com/u/656365?v=3&s=80" width=80></img> | Krzysztof Nowak | Organization Admin, Mentor |  [https://gitter.im/krzysztof](https://gitter.im/krzysztof) | k.nowak@cern.ch |
+| <img src="https://avatars1.githubusercontent.com/u/656365?v=3&s=80" width=80></img> | Krzysztof Nowak | Organization Admin, Mentor |  [https://gitter.im/krzysztof](https://gitter.im/krzysztof) | k.nowak@cern.ch |
 | ![](https://avatars3.githubusercontent.com/u/1814661?v=3&s=80) | Alexander Ioannidis | Organization Admin, Mentor | [https://gitter.im/slint](https://gitter.im/slint) | a.ioannidis@cern.ch |
 | ![](https://avatars3.githubusercontent.com/u/1698163?v=3&s=80) | Lars Holm Nielsen | Mentor | [https://gitter.im/lnielsen](https://gitter.im/lnielsen) | lars.holm.nielsen@cern.ch |
 | ![](https://avatars0.githubusercontent.com/u/717470?v=3&s=80) | Jose Benito Gonzalez | Mentor | [https://gitter.im/jbenito3](https://gitter.im/jbenito3) | jose.benito.gonzalez@cern.ch |
