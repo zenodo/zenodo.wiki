@@ -81,11 +81,31 @@ Finally, for general questions about Zenodo you can also write an email to info@
 
 # Ideas List
 
-All projects from the list require very good knowledge of Python. Previous experience with Flask, Django or other Python web framework is a big plus!. All of the projects require basic knowledge of OOP, relational databases, unless mentioned in **Relevant skills**, then it's treated as strong requirement and good understanding.
+## Pre-requisites:
 
-All projects from the list involve initial planning and design of the module/feature, coding and writing tests, and finally documentation. Those have to be accounted for in the proposal's **Deliverables**.
+#### Required technical skills:
 
-## Researcher Profiles
+All projects from the list require very good knowledge of **Python**. Previous experience with **Flask**, **Django** or other Python web framework is a big plus!.
+All of the projects require good knowledge of **Object Oriented Programming**, **relational databases** (knowledge of PostgreSQL, SQLAlchemy is a big plus!).
+
+#### Extra skills:
+
+Most projects require some basic knowledge of **Elasticsearch** and asynchronous tasks (**Celery**) and some basic Frontend skills (**AngularJS**, **Javascript**, **HTML+Bootstrap**).
+Two projects require specialized knowledge of **Machine learning**, **Data analysis** and the corresponding Python tools (**Scikit-learn**, **NumPy**, **Matplotlib** and others).
+
+We don't expect you to know all of them apart from the Required ones (many of the Extra skills are project-specific), but the more you know, of course, the better!
+
+All projects from the list involve:
+
+* Initial planning and design of the module/feature
+* Coding and writing tests
+* Developer's (and sometimes User's) documentation.
+
+Those have to be accounted for in the proposal's **Deliverables**.
+
+## Ideas:
+
+### Researcher Profiles
 
 **Difficulty:** 2.5/5
 
@@ -105,7 +125,7 @@ Some suggestions on profile-relevant information:
 
 **Possible mentors**: Alex, Lars, Krzysztof
 
-## Research data metadata extraction
+### Research data metadata extraction
 
 **Difficulty**: 4.5/5
 
@@ -126,7 +146,7 @@ Some relevant technologies:
 * Part of the project can involve the analysis of the extraction algorithms and visualization of the results, e.g.: How accurate are the extracted titles?
 
 
-## Advanced Data Previewers
+### Advanced Data Previewers
 **Difficulty**: 3.5/5
 **Relevant skills**: Strong frontend skills (Javascript, Bootstrap, HTML).
 
@@ -150,7 +170,7 @@ Some more ideas:
 * Integration of IIIF into image previewer
 
 
-## Spam filtering and content classification
+### Spam filtering and content classification
 
 **Difficulty**: 5/5
 
@@ -169,7 +189,7 @@ The idea of this project is to analyze current Zenodo records metadata (which is
 
 **Possible mentors**: Alex, Krzysztof
 
-## Zenodo CLI
+### Zenodo CLI
 
 **Difficulty**: 3/5
 
