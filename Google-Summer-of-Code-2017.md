@@ -1,10 +1,16 @@
 # Introduction
+Welcome to Zenodo's Google Summer of Code 2017 wiki page!
 
-Welcome to Zenodo's Google Summer of Code 2017!
+Dear Student,
 
-Thank you for taking the first step to make Science more Open!
-On this wiki you will find all necessary information related to GSoC and getting started with Zenodo.
+Thank you for taking the first step towards making the Science more Open!
+We hope you will choose to contribute to our mission, and have a great learning experience
+while doing so.
+On this wiki you will find all necessary information related to GSoC and getting started with Zenodo development.
+
 If you find any information missing, let us know and we'll add it here.
+
+Zenodo Team
 
 # Table of Contents
 
@@ -30,7 +36,7 @@ If you find any information missing, let us know and we'll add it here.
 
 ## Code and documentation
 
-Zenodo's main code lives on the GitHub repository
+Zenodo's code lives in a GitHub repository:
 [https://github.com/zenodo/zenodo](https://github.com/zenodo/zenodo).
 
 The developer documentation can be found at
@@ -38,21 +44,26 @@ The developer documentation can be found at
 It contains a getting started guide on how to setup Zenodo locally.
 Don't hesitate to contact us if you get stuck.
 
-Zenodo is largely based on Invenio, a general purpose digital library software,
-initially created and developed at CERN, and nowadays in collaboration with many
-other scientific institutes worldwide. Most of the available projects will
-involve adding something to an already existing Invenio module (or creating a
-new one), and then writing an integration layer in Zenodo.
+Zenodo is a digital archive, written in Python and Flask,
+and is largely based on Invenio - a general purpose digital library software
+initially created and developed at CERN, and nowadays with contributions from
+many other scientific institutes worldwide. Most of the available projects will
+involve adding something to an already existing Invenio module or creating a
+new one, and then writing an integration layer in Zenodo.
 
 To get familiar with Invenio, please take a look at
 [http://invenio.readthedocs.io](http://invenio.readthedocs.io). Because Invenio
 is used by so many libraries and institutes worldwide it was designed in a
 highly modular fashion, with each module being a separate repository installed
-with pip. You can think of them as plugins, or extensions.
+with pip. You can think of them as plugins or extensions out of which you can
+build your own library, archive, document server, and much more.
+Each module in Invenio is usually very generic and unaware of a specific service
+it's going to be used for. Instead, it's highly configurable, so that the basic
+functionality can be easily tailored to specific needs.
 
 You can find the full collection of Invenio modules at
 [https://github.com/inveniosoftware](https://github.com/inveniosoftware).
-Invenio modules follow the naming convention "Invenio-<Foo>". To see what
+Invenio modules follow the naming convention "Invenio-[Foobar]". To see what
 modules Zenodo is using, just take a look at Zenodo's ``setup.py`` list
 [here](https://github.com/zenodo/zenodo/blob/master/setup.py#L100-L138).
 
@@ -60,16 +71,19 @@ modules Zenodo is using, just take a look at Zenodo's ``setup.py`` list
 
 A production instance of Zenodo lives at
 [https://zenodo.org](https://zenodo.org). Feel free to create an account and
-publish any papers, thesis or any scientific output you might have, but **don't
-create test records here**. This is a production instance, and every time you
-publish a record, we register a
+publish any papers, thesis or any scientific output you have, but **don't
+create test records here**. This is a production service, and every time you
+publish a record, Zenodo registers a
 [DOI](https://en.wikipedia.org/wiki/Digital_object_identifier). It's the real
 deal.
 
-For testing we have setup up a Sandbox server:
+For playing around we have setup up a Sandbox server:
 [https://sandbox.zenodo.org](https://sandbox.zenodo.org). You don't have to
-worry about spamming Sandbox - information stored there stays there and we wipe it clean once in a while anyway.
-**Especially use Sandbox when testing the REST API!** - It's not fun to remove a thousand "Test" records ;)
+worry about spamming Sandbox - information stored there, stays there and we wipe it clean once in a while anyway.
+**Especially use Sandbox when testing the REST API!**
+
+During development you will be mostly using your local instance of Zenodo.
+Completed projects will first end up on Sandbox and will be tested by us as well as by our users for a while. Finally when the feature is ready it goes to production.
 
 ## Discussion channels
 
@@ -99,26 +113,25 @@ Before you submit a proposal, please make sure you have completed the following:
 1. Demonstrate your skills by challenging some of the issues on our GitHub
    repository tagged as
    [``low-hanging-fruit``](https://github.com/zenodo/zenodo/labels/low-hanging%20fruit).
-1. Contact us! We want you to discuss your project idea with us and see how you
-   would attack the problem!
+1. Choose an idea from the Ideas List, think about it for a while and contact us if you have any questions or more ideas! We'll be happy to discuss your project idea with us and see how you would attack the problem!
 
 ## What we can offer and what we expect
 
-Zenodo is part of our daily jobs. Thanks to that we can offer you a high
+Zenodo is part of our daily jobs. Because of that we can offer you a high
 availability of our guidance and mentorship during working hours (8:00-18:00
 CEST), and some availability outside and on the weekends. We are researchers,
 educators and tutors ourselves and we have experience with mentoring interns,
-students as well as GSoC students. We have dedicated part of our daily jobs-time
-during GSoC exclusively for GSoC mentorship, so we can make this a great
+students as well as GSoC students. We have dedicated part of our daily jobs at CERN
+during GSoC exclusively for mentoring and guiadance, so we can make this a great
 learning experience for you.
 
 We expect a similar dedication from you.
 
 If you plan on getting any other secret cool internships or side jobs this
-summer, please don't apply with us. We know that this is a remote job, and you
+summer, **please don't apply with us**. We know that this is a remote job, and you
 might think you'll be able to pull it off, but trust us, it won't be the same
-and we'll notice... Even the easiest of the projects here require full-time-job kind of dedication,
-if you don't give it that, you'll be at a very high risk of failing.
+and we'll notice... Even the easiest of the projects here require full-time job
+type of dedication - if you don't give it that, you'll be at a very high risk of failing.
 We promise to take our role seriously, if you don't, you'll waste a spot
 for somebody that would have taken this opportunity to the fullest.
 
