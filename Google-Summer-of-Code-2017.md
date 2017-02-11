@@ -1,16 +1,12 @@
 # Introduction
 Welcome to Zenodo's Google Summer of Code 2017 wiki page!
 
-Dear Student,
-
 Thank you for taking the first step towards making the Science more Open!
 We hope you will choose to contribute to our mission, and have a great learning experience
 while doing so.
 On this wiki you will find all necessary information related to GSoC and getting started with Zenodo development.
 
 If you find any information missing, let us know and we'll add it here.
-
-Zenodo Team
 
 # Table of Contents
 
