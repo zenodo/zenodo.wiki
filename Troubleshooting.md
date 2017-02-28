@@ -2,8 +2,7 @@
 ```
 E           ConnectionTimeout: ConnectionTimeout caused by - ReadTimeout(HTTPConnectionPool(host='localhost', port=9200): Read timed out. (read timeout=10))
 ```
-**A 1: It's an issue with elasticsearch timing out. Just restart the build and it should pass.**
-
+**A 1:** It's an issue with elasticsearch timing out. Just restart the build and it should pass.
 
 **Q 2: I get the following when I try to run zenodo locally (``zenodo run``):**
 ```
