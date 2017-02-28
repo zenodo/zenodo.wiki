@@ -15,9 +15,15 @@ sqlalchemy.exc.OperationalError: (psycopg2.OperationalError) fe_sendauth: no pas
 
 NOTE: Depending on where the PostgreSQL is installed in your system, the URI of the DB might be slightly different. Nonetheless, it should follow the pattern ``postgresql://user:password@localhost:port/database_name``
 
-**Q 3: I've tried to create an ES index and now I have the following error:**
+**Q 3: I've tried to create an ES index and now I have the following error(s):**
 ```
 elasticsearch.exceptions.NotFoundError: TransportError(404, 'index_not_found_exception', 'no such index')
+
+...or...
+
+elasticsearch.exceptions.RequestError: TransportError(400, 'mapper_parsing_exception', 'No handler for type [attachment] declared on field [_attachment]')
 ```
 
-**A 3:** Make sure you are using Elasticsearch in version 2.x. Elasticsearch 5.x is not yet supported. After execute the ``zenodo index destroy`` command. If you get the same error, it means that there was an error with the previous initialization of the index and now not all of indices are installed. You can fix that by force-removing it ``zenodo index destroy --force``. After that try again with ``zenodo index init``.
+**A 3:** Make sure you are using Elasticsearch in version 2.x. Elasticsearch 5.x is not yet supported. Another requirement is the [Elasticsearch Mapper Attachments Plugin](https://github.com/elastic/elasticsearch-mapper-attachments), used for file content indexing, which can be installed by running ``/usr/share/elasticsearch/bin/plugin install -b mapper-attachments``. 
+
+After executing the ``zenodo index destroy`` command, if you get the same error, it means that there was an error with the previous initialization of the index and now not all of indices are properly created. You can fix that by force-removing it ``zenodo index destroy --force`` and retrying again with ``zenodo index init``.
