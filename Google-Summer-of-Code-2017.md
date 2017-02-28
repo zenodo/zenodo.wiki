@@ -106,6 +106,7 @@ Before you submit a proposal, please make sure you have completed the following:
    Go to the appropriate Invenio module to check out what it actually does.
    Most of your code will end up being an Invenio module, with a small layer of Zenodo code on top of it.
    You can find more on Zenodo/Invenio codebases in the [Code and documentation](#code-and-documentation) section above.
+1. If you experience a problem with setting up zenodo locally, take a look at our [Troubleshooting](https://github.com/zenodo/zenodo/wiki/Troubleshooting) page. Otherwise, ask away on Gitter :)
 1. Demonstrate your skills by challenging some of the issues on our GitHub
    repository tagged as
    [``low-hanging-fruit``](https://github.com/zenodo/zenodo/labels/low-hanging%20fruit).
