@@ -14,6 +14,8 @@ sqlalchemy.exc.OperationalError: (psycopg2.OperationalError) fe_sendauth: no pas
 
 ``export APP_SQLALCHEMY_DATABASE_URI="postgresql://admin:zenodo@localhost/zenodo"``
 
+NOTE: Depending on where the PostgreSQL is installed in your system, the URI of the DB might be slightly different. Nonetheless, it should follow the pattern ``postgresql://user:password@localhost:port/database_name``
+
 **Q 3: I've tried to create an ES index and now I have the following error:**
 ```
 elasticsearch.exceptions.NotFoundError: TransportError(404, 'index_not_found_exception', 'no such index')
