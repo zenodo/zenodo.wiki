@@ -61,5 +61,7 @@ W: Failed to fetch http://security.debian.org/debian/dists/updates/InRelease
 W: Some index files failed to download. They have been ignored, or old ones used instead.
 ```
 
-**Answer:**  It's also related to the network you're in and/or proxy settings, please take a look at this SO question: http://stackoverflow.com/questions/23111631/cannot-download-docker-images-behind-a-proxy/28093517#28093517
-and this docker guide: https://docs.docker.com/engine/admin/systemd/#/http-proxy
+**Answer:**  It's also related to the network you're in and/or proxy settings, please take a look at this SO question:
+http://stackoverflow.com/questions/23111631/cannot-download-docker-images-behind-a-proxy/28093517#28093517
+and this docker guide:
+https://docs.docker.com/engine/admin/systemd/#/http-proxy
