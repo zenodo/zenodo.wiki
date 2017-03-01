@@ -47,4 +47,17 @@ npm ERR! github.com[1: 192.30.253.113]: errno=Operation timed out
 (...)
 ```
 
-**A 4:** Multiple users have already reported this to be a networking issue. If you're behind a proxy or on a bad internet connection, please try change networks and try again.
+**A 4:** Multiple users have already reported this to be a networking issue. If you're behind a proxy or on a university connection which might be blocking some sites, please try change networks or take a look at possible solution here: https://jjasonclark.com/how-to-setup-node-behind-web-proxy/
+
+**Q 5:** When running ``docker-compose build`` I get errors like this:
+```
+  Cannot initiate the connection to deb.debian.org:80 (..) - connect (101: Network is unreachable)
+W: Failed to fetch http://deb.debian.org/debian/dists/jessie/InRelease
+W: Failed to fetch http://deb.debian.org/debian/dists/jessie-updates/InRelease
+W: Failed to fetch http://security.debian.org/debian/dists/updates/InRelease
+(...)
+W: Some index files failed to download. They have been ignored, or old ones used instead.
+```
+
+**A 5:** It's also related to the network you're in and/or proxy settings, please take a look at this SO question: http://stackoverflow.com/questions/23111631/cannot-download-docker-images-behind-a-proxy/28093517#28093517
+and this docker guide: https://docs.docker.com/engine/admin/systemd/#/http-proxy
