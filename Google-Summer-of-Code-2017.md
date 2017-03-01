@@ -289,13 +289,13 @@ Project)
 
 Users can take a peek into the data currently stored on Zenodo without need to
 download it. At the moment only some formats are supported: CSV, PDF,
-TIFF, PNG, JPG and ZIP. Zenodo contains over 100.000 image records (see https://zenodo.org/search?page=1&size=20&q=&file_type=png). The goal of this project would be to first enhance the image previewing capabilities (required) and as a secondary objective extend it with more formats (optional).
+TIFF, PNG, JPG and ZIP. Zenodo contains over 100.000 image records (take a look [HERE](https://zenodo.org/search?page=1&size=20&q=&file_type=png) ). The goal of this project would be to first enhance the image previewing capabilities (required) and as a secondary objective extend it with more formats (optional).
 
-To improve our image previewing support we could use a powerful [IIIF](http://iiif.io/), so that large images can be scaled, rotated and cropped. In addition to that, it would be helpful if users could see a small thumbnail of the images directly in the search result. This will require generation of thumbnails and some angular work to make them appear in search.
+1) To improve our image previewing support we could use a powerful [IIIF](http://iiif.io/), so that large images can be scaled, rotated and cropped. Some records contain multiple images, perhaps we could render those as tiles or a gallery. In addition to that, it would be helpful if users could see a small thumbnail of the images directly in the search result. This will require generation of thumbnails and some angular + elasticsearch work to make them appear in search results (i.e. Imagine a small image thumbnail next to each record [HERE](https://zenodo.org/search?page=1&size=20&q=&file_type=png) )
 
-For more data formats support, we could extend them with IPython notebook, geographical metadata previewing, 3D models or plotting of CSV data.
+2) For more data formats support, we could extend them with IPython notebook, geographical metadata previewing, 3D models or plotting of CSV data.
 
-This project is heavy in frontend work and requires strong knowledge of
+This project is partially focused on the frontend work and requires strong knowledge of
 JavaScript. Nonetheless, it can involve using mostly some of the off-shelf tools
 and libraries, with only a small JS integration layer and customization.
 
