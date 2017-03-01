@@ -47,4 +47,4 @@ npm ERR! github.com[1: 192.30.253.113]: errno=Operation timed out
 (...)
 ```
 
-**A 4:** Multiple users have already reported this to be a networking issue. If you're behind a proxy or on a bad internet connection, please try change your network connection and try again.
+**A 4:** Multiple users have already reported this to be a networking issue. If you're behind a proxy or on a bad internet connection, please try change networks and try again.
