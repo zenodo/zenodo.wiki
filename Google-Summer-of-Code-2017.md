@@ -14,7 +14,7 @@ If you find any information missing, let us know and we'll add it here.
     1. [Code and documentation](#code-and-documentation)
     1. [Production and QA instances](#production-and-qa-instances)
     1. [Discussion channels](#discussion-channels)
-    1. [Before you submit a proposal](#before-you-submit-a-proposal)
+    1. [How to get started](#how-to-get-started)
     1. [What we can offer and what we expect](#what-we-can-offer-and-what-we-expect)
 1. [How to contact us](#how-to-contact-us)
 1. [**Ideas List**](#ideas-list)
@@ -91,25 +91,22 @@ Formal development discussions should be done as part of a GitHub Issues
 [https://github.com/zenodo/zenodo/issues](https://github.com/zenodo/zenodo/issues), or inside pull requests.
 Gitter is great for quick updates, but not so good for long discussions or searching chat history.
 
-## Before you submit a proposal
+## How to get started.
 
 The next two sections might be the most important sections from this guide, as they
-describe how to successfully apply with us, what we can offer to you as
+describe how to successfully apply with us as well as what we can offer to you as
 mentors, and what we expect from you during this GSoC. Please read them carefully.
 It's *crucial* to your project's success!
 
-Before you submit a proposal, please make sure you have completed the following:
+Before you submit an idea proposal, please make sure you have completed the following:
 
-1. Install Zenodo locally, load the demo records and play around with the system to get the feeling on how it works and what it offers to users.
-1. Get familiar with the Zenodo source code. Zenodo is based on Invenio
-   framework - in many places you will see something like ``from invenio_foobar import bazbar, spam, eggs``.
-   Go to the appropriate Invenio module to check out what it actually does.
-   Most of your code will end up being an Invenio module, with a small layer of Zenodo code on top of it.
-   You can find more on Zenodo/Invenio codebases in the [Code and documentation](#code-and-documentation) section above.
+1. Install Zenodo locally, load the demo records and play around with the system to get the feeling on how it works and what it offers to users. Information on how to do that is available at [Zenodo documentation](http://zenodo.readthedocs.io/en/latest/).
 1. If you experience a problem with setting up zenodo locally, take a look at our [Troubleshooting](https://github.com/zenodo/zenodo/wiki/Troubleshooting) page. Otherwise, ask away on Gitter :)
-1. Demonstrate your skills by challenging some of the issues on our GitHub
-   repository tagged as
-   [``low-hanging-fruit``](https://github.com/zenodo/zenodo/labels/low-hanging%20fruit).
+1. Get familiar with the Zenodo source code. Zenodo is based on Invenio framework - in many places you will see something like ``from invenio_foobar import bazbar, spam, eggs``.
+Go to the appropriate Invenio module to check out what it actually does.
+Most of your code will end up being an Invenio module, with a small layer of Zenodo code on top of it.
+You can find more on Zenodo/Invenio codebases in the [Code and documentation](#code-and-documentation) section above.
+1. If you already know which Project Idea from the list you would like to pursue, find the relevant Zenodo and Invenio code and try to close a small task or an issue related to that. Otherwise, demonstrate your skills by challenging some of the issues on our GitHub repository tagged as [``low-hanging-fruit``](https://github.com/zenodo/zenodo/labels/low-hanging%20fruit).
 1. Choose an idea from the Ideas List, think about it for a while and contact us if you have any questions or more ideas! We'll be happy to discuss your project idea with us and see how you would attack the problem!
 
 ## What we can offer and what we expect
