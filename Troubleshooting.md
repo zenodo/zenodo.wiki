@@ -37,7 +37,7 @@ Don't forget to restart your Elasticsearch instance with
 After executing the ``zenodo index destroy`` command, if you get the same error, it means that there was an error with the previous initialization of the index and now not all of indices are properly created. You can fix that by force-removing it ``zenodo index destroy --force`` and retrying again with ``zenodo index init``.
 
 
-**Q 4: I'm having some NPM errors when running ``./scripts/setup-assets.sh``, like:
+**Q 4: I'm having some NPM errors when running ``./scripts/setup-assets.sh``, like:**
 ```
 (...)
 npm ERR! Cloning into bare repository '/user/.npm/_git-remotes/git-github-com-webcanvas-angular-schema-form-ckeditor-git-b213fa934759a18b1436e23bfcbd9f0f730f1296-b1e2a8ac'...
