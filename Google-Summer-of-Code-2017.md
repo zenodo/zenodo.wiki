@@ -280,20 +280,20 @@ Some relevant technologies:
 
 ### Advanced Data Previewers
 
-**Description**: *Enhance Zenodo's in-browser data previeving plugins with more formats and a powerful image-previewing standard IIIF*
+**Description**: *Enhance Zenodo's in-browser data previeving plugins with better image previewing using IIIF and support more data formats.*
 
 **Difficulty**: 3-4/5 (Depending on the amount of previewers proposed for a
 Project)
 
-**Relevant skills**: Strong frontend skills (Javascript, Bootstrap, HTML).
+**Relevant skills**: Strong frontend skills (Javascript, Bootstrap, HTML), basic Elasticsearch.
 
 Users can take a peek into the data currently stored on Zenodo without need to
-download it. At the moment only a handful of formats are supported: CSV, PDF,
-TIFF, PNG, JPG and ZIP. It would be great to extend it with more formats
-(IPython notebook, geographical metadata previewing, 3D models, Plotting of CSV
-data), as well as improve our image previewing to support
-[IIIF](http://iiif.io/), so that large images can be scaled, rotated and
-cropped.
+download it. At the moment only some formats are supported: CSV, PDF,
+TIFF, PNG, JPG and ZIP. Zenodo contains over 100.000 image records (see https://zenodo.org/search?page=1&size=20&q=&file_type=png). The goal of this project would be to first enhance the image previewing capabilities (required) and as a secondary objective extend it with more formats (optional).
+
+To improve our image previewing support we could use a powerful [IIIF](http://iiif.io/), so that large images can be scaled, rotated and cropped. In addition to that, it would be helpful if users could see a small thumbnail of the images directly in the search result. This will require generation of thumbnails and some angular work to make them appear in search.
+
+For more data formats support, we could extend them with IPython notebook, geographical metadata previewing, 3D models or plotting of CSV data.
 
 This project is heavy in frontend work and requires strong knowledge of
 JavaScript. Nonetheless, it can involve using mostly some of the off-shelf tools
@@ -305,21 +305,21 @@ elsewhere!
 
 Some more ideas:
 
+* Multiple-image galleries for records with more than one image, preferably by
+  using a IIIF JavaScript viewer like [OpenSeadragon](https://openseadragon.github.io/)
 * GitHub Issue on research data previewing:
   https://github.com/zenodo/zenodo/issues/461
 * In-browser 3D models previewing library: http://vcg.isti.cnr.it/3dhop/
 * Extension of archive previewing formats with TAR.GZ and RAR
-* Multiple-image galleries for records with more than one image, preferably by
-  using a IIIF JavaScript viewer like [OpenSeadragon](https://openseadragon.github.io/)
 * Plotting of CSV data (simple 2D scatter plot, pie distribution charts, etc.)
 * Jupyter notebook previewing
 
 **Expected outcome**:
 
-* Extension of the
-  [Invenio-Previewer](https://github.com/inveniosoftware/invenio-previewer) with
-  richer previewers and more previewing formats
 * Integration of IIIF into image previewer
+* Image files thumbnail generation tasks, and integration into search results.
+* Extension of the [Invenio-Previewer](https://github.com/inveniosoftware/invenio-previewer) with
+  richer previewers and more previewing formats.
 
 **Possible mentors**: Alex, Lars
 
