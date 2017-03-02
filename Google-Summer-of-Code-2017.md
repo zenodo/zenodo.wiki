@@ -103,10 +103,12 @@ Before you submit an idea proposal, please make sure you have completed the foll
 1. Install Zenodo locally, load the demo records and play around with the system to get the feeling on how it works and what it offers to users. Information on how to do that is available at [Zenodo documentation](http://zenodo.readthedocs.io/en/latest/).
 1. If you experience a problem with setting up zenodo locally, take a look at our [Troubleshooting](https://github.com/zenodo/zenodo/wiki/Troubleshooting) page. Otherwise, ask away on Gitter :)
 1. Get familiar with the Zenodo source code. Zenodo is based on Invenio framework - in many places you will see something like ``from invenio_foobar import bazbar, spam, eggs``.
-Go to the appropriate Invenio module to check out what it actually does.
+Go to the corresponding Invenio module to check out what it actually does.
 Most of your code will end up being an Invenio module, with a small layer of Zenodo code on top of it.
 You can find more on Zenodo/Invenio codebases in the [Code and documentation](#code-and-documentation) section above.
 1. If you already know which Project Idea from the list you would like to pursue, find the relevant Zenodo and Invenio code and try to close a small task or an issue related to that. Otherwise, demonstrate your skills by challenging some of the issues on our GitHub repository tagged as [``low-hanging-fruit``](https://github.com/zenodo/zenodo/labels/low-hanging%20fruit).
+  1. To prevent double work, comment under the Issue that you have started work on it.
+  1. If somebody else commented more than 24 hours ago without further follow-up, ask if you can take it.
 1. Choose an idea from the Ideas List, think about it for a while and contact us if you have any questions or more ideas! We'll be happy to discuss your project idea with us and see how you would attack the problem!
 
 ## What we can offer and what we expect
@@ -232,6 +234,10 @@ Some suggestions on profile-relevant information:
 * "Following" other users.
 * Some basic statistics about the researcher's total contribution.
 
+Related Issues:
+ * https://github.com/zenodo/zenodo/issues/911
+ * https://github.com/zenodo/zenodo/issues/682
+
 **Expected outcome**: A public profile page showcasing a researcher's work. A
 REST API endpoint allowing to query for researcher profiles.
 
@@ -307,12 +313,15 @@ Some more ideas:
 
 * Multiple-image galleries for records with more than one image, preferably by
   using a IIIF JavaScript viewer like [OpenSeadragon](https://openseadragon.github.io/)
-* GitHub Issue on research data previewing:
-  https://github.com/zenodo/zenodo/issues/461
 * In-browser 3D models previewing library: http://vcg.isti.cnr.it/3dhop/
 * Extension of archive previewing formats with TAR.GZ and RAR
 * Plotting of CSV data (simple 2D scatter plot, pie distribution charts, etc.)
 * Jupyter notebook previewing
+
+Related Issues:
+ * https://github.com/zenodo/zenodo/issues/794
+ * https://github.com/zenodo/zenodo/issues/461
+ * https://github.com/zenodo/zenodo/issues/935
 
 **Expected outcome**:
 
