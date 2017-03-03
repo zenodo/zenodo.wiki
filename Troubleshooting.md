@@ -65,3 +65,10 @@ W: Some index files failed to download. They have been ignored, or old ones used
 http://stackoverflow.com/questions/23111631/cannot-download-docker-images-behind-a-proxy/28093517#28093517
 and this docker guide:
 https://docs.docker.com/engine/admin/systemd/#/http-proxy
+
+In addition to that you might get the following error (or similar) related to DNS:
+```
+fatal: unable to access 'https://github.com/zenodo/zenodo-migrator.git/': Could not resolve host: github.com
+```
+Try this: (**TODO: unconfirmed if works**)
+https://robinwinslow.uk/2016/06/23/fix-docker-networking-dns/
