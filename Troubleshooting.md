@@ -70,5 +70,5 @@ In addition to that you might get the following error (or similar) related to DN
 ```
 fatal: unable to access 'https://github.com/zenodo/zenodo-migrator.git/': Could not resolve host: github.com
 ```
-Try this: (**TODO: unconfirmed if works**)
+Follow the guide here:
 https://robinwinslow.uk/2016/06/23/fix-docker-networking-dns/
