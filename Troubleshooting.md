@@ -66,9 +66,9 @@ http://stackoverflow.com/questions/23111631/cannot-download-docker-images-behind
 and this docker guide:
 https://docs.docker.com/engine/admin/systemd/#/http-proxy
 
-In addition to that you might get the following error (or similar) related to DNS:
+In addition to that, if you get the following (or similar) error with the DNS:
 ```
 fatal: unable to access 'https://github.com/zenodo/zenodo-migrator.git/': Could not resolve host: github.com
 ```
-Follow the guide here:
+You need to follow the guide here:
 https://robinwinslow.uk/2016/06/23/fix-docker-networking-dns/
