@@ -72,6 +72,7 @@ fatal: unable to access 'https://github.com/zenodo/zenodo-migrator.git/': Could 
 ```
 You need to follow the guide here:
 https://robinwinslow.uk/2016/06/23/fix-docker-networking-dns/
+
 If still getting problems related to npm try out using different connections instead of your university connection or see some solutions here:
 1. http://stackoverflow.com/questions/7559648/is-there-a-way-to-make-npm-install-the-command-to-work-behind-proxy
 2. http://stackoverflow.com/questions/25660936/using-npm-behind-corporate-proxy-pac
