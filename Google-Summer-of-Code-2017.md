@@ -402,10 +402,10 @@ Instead, it's a stand-alone application which will talk with Zenodo's REST API.
 Nonetheless, it will have to follow the coding guidelines and coding style of
 our main codebase.
 
-The project will involve:
+Some ideas and requirements:
 * Reading, testing and very good understanding of Zenodo's [REST
   API](https://zenodo.org/dev)
-    * **Use our [Sandbox](https://sandbox.zenodo.org/) instance for testing!**
+    * **Remember to use your local instance of Zenodo for testing, not production!**
 * Propose a clean set of CLI instructions for common actions such as:
     * CRUD operations on a deposit
     * Files upload
