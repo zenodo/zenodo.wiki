@@ -359,6 +359,9 @@ for the paper recommendation system (as well as a spam filter). The result of
 such classifier would be a small piece of metadata information (JSON), which can
 then be plugged into our search engine.
 
+* **A snapshot of Zenodo's metadata prepared for this task can be found here: [https://doi.org/10.5281/zenodo.375909](https://doi.org/10.5281/zenodo.375909)**
+
+
 **Expected outcome**:
 
 * Initial data analysis of current Zenodo records based on spam records.
