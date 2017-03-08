@@ -359,10 +359,11 @@ for the paper recommendation system (as well as a spam filter). The result of
 such classifier would be a small piece of metadata information (JSON), which can
 then be plugged into our search engine.
 
-Getting started information:
+**Getting started information:**
+
 * **A snapshot of Zenodo's metadata prepared for this project can be found here: [https://doi.org/10.5281/zenodo.375909](https://doi.org/10.5281/zenodo.375909)**
 * Description of the dataset and its format is available in the record description.
-* Metadata contains much more data than you might find useful. You might need to modify it and reduce it to fit your classifier.
+* Metadata contains much more features than you might find useful for classification. Moreover some data might be of poor quality (standard in real world machine learning). You might need to determine which features carry meaningful information.
 * Some metadata needs cleaning, e.g.: keywords contains very useful information in general, but it's "dirty" - sometimes it's a list of strings (as it should), but sometimes it's a list with a single string containing comma-separated keywords - you might need to take good look at the data and clean it up a bit to get some useful information.
 * A good classifier will depend on general text fields such "description", "title", "keywords", "filename"/"filetype", "subjects" etc. and less on publishing conditions or time-related fields, such as "publication_date". Many SPAM records on Zenodo were published within one day by a spammer with a script. In this case "publication_date" might emerge as a very good SPAM/NON-SPAM differentiating feature, and give you false "good" classification score during training, but would probably fail miserably for any new batch-SPAM that might come in the future.
 * It is not guaranteed that metadata which was classified as non-spam might not be a SPAM record indeed. Classification was done selectively by a human, hence there is probably is a lot of false-negatives in the data.
