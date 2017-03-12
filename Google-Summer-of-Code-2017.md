@@ -83,8 +83,7 @@ Completed projects will first end up on Sandbox and will be tested by us as well
 
 ## Discussion channels
 
-We do our general chatting, troubleshooting and help on Gitter:
-[https://gitter.im/zenodo/zenodo](gitter.im/zenodo/zenodo). Feel free to stop by
+We do our general chatting, troubleshooting and help on Gitter: https://gitter.im/zenodo/zenodo. Feel free to stop by
 to say Hi, and mention that you're a GSoC student :)
 
 Formal development discussions should be done as part of a GitHub Issues
