@@ -31,14 +31,14 @@ If you haven't found your problem in the places mentioned above, it is important
   - Elasticsearch error? - ..you guessed it! :)
 
 # List of known issues
-## A build in Travis grid fails with the following error:
+## Q: A build in Travis grid fails with the following error:
 ```
 E           ConnectionTimeout: ConnectionTimeout caused by - ReadTimeout(HTTPConnectionPool(host='localhost', port=9200): Read timed out. (read timeout=10))
 ```
 
 **Answer:** It's not an issue with your code but a known issue with elasticsearch timing out on our test setup. Just ping us (@krzysztof or @slint) on the PR that travis fails with ES timeout and we will restart the build (it should pass)..
 
-## Error during ``zenodo run``:
+## Q: Error during ``zenodo run``:
 ```
 sqlalchemy.exc.OperationalError: (psycopg2.OperationalError) fe_sendauth: no password supplied
 ```
@@ -51,7 +51,7 @@ export APP_SQLALCHEMY_DATABASE_URI="postgresql://admin:zenodo@localhost/zenodo"
 
 **NOTE:** Depending on where the PostgreSQL is installed in your system, the URI of the DB might be slightly different. Nonetheless, it should follow the pattern ``postgresql://user:password@localhost:port/database_name``
 
-## I've tried to create an ES index and now I have the following error(s):
+## Q: I've tried to create an ES index and now I have the following error(s):
 ```
 elasticsearch.exceptions.NotFoundError: TransportError(404, 'index_not_found_exception', 'no such index')
 
@@ -71,7 +71,7 @@ Don't forget to restart your Elasticsearch instance with
 After executing the ``zenodo index destroy`` command, if you get the same error, it means that there was an error with the previous initialization of the index and now not all of indices are properly created. You can fix that by force-removing it ``zenodo index destroy --force`` and retrying again with ``zenodo index init``.
 
 
-## NPM errors while running ``./scripts/setup-assets.sh``:
+## Q: NPM errors while running ``./scripts/setup-assets.sh``:
 ```
 (...)
 npm ERR! Cloning into bare repository '/user/.npm/_git-remotes/git-github-com-webcanvas-angular-schema-form-ckeditor-git-b213fa934759a18b1436e23bfcbd9f0f730f1296-b1e2a8ac'...
@@ -83,7 +83,7 @@ npm ERR! github.com[1: 192.30.253.113]: errno=Operation timed out
 
 **Answer:** Multiple users have already reported this to be a networking issue. If you're behind a proxy or on a university connection which might be blocking some sites, please try change networks or take a look at possible solution here: https://jjasonclark.com/how-to-setup-node-behind-web-proxy/
 
-## Error during ``docker-compose build``:
+## Q: Error during ``docker-compose build``:
 
 ```
   Cannot initiate the connection to deb.debian.org:80 (..) - connect (101: Network is unreachable)
@@ -112,7 +112,7 @@ If still getting problems related to npm try out using different connections ins
 2. http://stackoverflow.com/questions/25660936/using-npm-behind-corporate-proxy-pac
 3. https://github.com/angular/angular-phonecat/issues/235
 
-## Changes to Zenodo take several minutes to show up on the webpage!
+## Q: Changes to Zenodo take several minutes to show up on the webpage!
 
 **Answer:** This can be realted to two things:
 
