@@ -28,10 +28,10 @@ If you haven't found your problem in the places mentioned above, it is important
 - Whether you use docker for DB, ES, MQ, Cache etc. or do you run those services "on metal".
 - If you are following the Installation Guide (http://zenodo.readthedocs.io/en/latest/) mention the step at which it happens.
 - Stacktrace if you are getting some on the terminal, screenshot if it's some error on the webpage.
-- If relevant to the error - provide the version of an application that is failing:
+- If relevant to the error, provide the version of an service/application/package that is failing:
   - NPM error? What's you NPM version?
-  - An error when running the server with "Invenio-Deposit"? What's the output of ``pip show invenio-deposit``?
-  - Elasticsearch error? - ..you guessed it! :)
+  - An error saying something about "Invenio-Deposit"? What's the version? (include output of ``pip show invenio-deposit``)?
+  - Elasticsearch error? ..you guessed it! :)
 
 # List of known issues
 ## Q: A build in Travis grid fails with the following error:
