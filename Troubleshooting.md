@@ -1,9 +1,9 @@
-# Troubleshooting Zenodo Installation Issues
+# Troubleshooting Zenodo
 
-This guide is intended on helping you resolve some of the common issues with running Zenodo locally (both installation and the local development), which boils down to two things:
+This small guide will help resolve some of the common issues with running Zenodo locally (both installation and development setup), which boils down to two things:
 
 1. How to find the answer in already reported problems.
-2. How to report a problem effectively.
+2. How to report a new problem effectively.
 
 **NOTE:** A lot of errors are related to *a)* not using docker for development but system-installed services (a million of your machine specific system-related things that can go wrong) and *b)* not using **virtualenvwrapper** (not just virtualenv) correctly and not working in a virtual environment as you install Zenodo and other related modules. Also, don't install everything with sudo (unless mentioned in the guide) if it doesn't work - it can actually produce further errors along the way.
 
