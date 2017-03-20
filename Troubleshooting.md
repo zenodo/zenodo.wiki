@@ -1,11 +1,14 @@
 # Troubleshooting Zenodo
 
-This small guide will help resolve some of the common issues with running Zenodo locally (both installation and development setup), which boils down to two things:
+This small guide will help resolve some of the common issues with running Zenodo locally, both installation (see [the documentaion](http://zenodo.readthedocs.io) and the development setup, which boils down to two things:
 
 1. How to find the answer in already reported problems.
 2. How to report a new problem effectively.
 
-**NOTE:** A lot of errors are related to *a)* not using docker for development but system-installed services (a million of your machine specific system-related things that can go wrong) and *b)* not using **virtualenvwrapper** (not just virtualenv) correctly and not working in a virtual environment as you install Zenodo and other related modules. Also, don't install everything with sudo (unless mentioned in the guide) if it doesn't work - it can actually produce further errors along the way.
+**NOTE:** A lot of errors are often related to:
+- Not using docker for development but system-installed services (a million of your machine specific system-related things that can go wrong), we highly recommend docker - this way we are all on the same page (more or less).
+- Not using **virtualenvwrapper** correctly (only virtualenv is not enough) and not working in a virtual environment as you install Zenodo and other related modules. Follow the installation guide of virtualenvwrapper [HERE](https://virtualenvwrapper.readthedocs.io/en/latest/).
+- Installing something with ``sudo``  (unless mentioned in Zenodo installation guide) which shouldn't be installed with ``sudo``. Running some step with sudo might work if something doesn't work for the first time, but **it will produce errors later along the way**. If some installation command is not working it's usually because you're not in a virtual environment. The only exception is that some fresh installations of docker need to be initially run with ``sudo`` (but this also has been solved: [How can I use docker without sudo](http://askubuntu.com/questions/477551/how-can-i-use-docker-without-sudo))
 
 ## How to find the answer in already reported problems
 
