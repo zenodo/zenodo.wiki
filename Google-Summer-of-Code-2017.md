@@ -471,6 +471,7 @@ should read the rest of the Guide, it's crucial for success!
        Engineering work plan.
  * The document should not be too long (2-4 pages). Feel free to write a longer
    document if you prefer, but please stay relevant to the project.
+ * If you need to pass some exams, or study during some weeks of GSoC it's fine. GSoC almost always coincides with some exam period in many countries. Just make sure you mention this in your proposal so you and your mentor can better organize the work around that time.
  * You can use the template below to start on your proposal.
 
 
