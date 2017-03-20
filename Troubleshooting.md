@@ -1,16 +1,49 @@
+# Troubleshooting Zenodo Installation Issues
+
+This guide is intended on helping you resolve some of the common issues with running Zenodo locally (both installation and the local development), which boils down to two things:
+
+1. How to find the answer in already reported problems.
+2. How to report a problem effectively.
+
+**NOTE:** A lot of errors are related to *a)* not using docker for development but system-installed services (a million of your machine specific system-related things that can go wrong) and *b)* not using **virtualenvwrapper** (not just virtualenv) correctly and not working in a virtual environment as you install Zenodo and other related modules. Also, don't install everything with sudo (unless mentioned in the guide) if it doesn't work - it can actually produce further errors along the way.
+
+## How to find the answer in already reported problems
+
+There are to places where the installation and local development problem are reported and they are reported in GitHub Issues tagged as ``installation``:
+- [Open Issues](https://github.com/zenodo/zenodo/issues?q=is%3Aissue+label%3Ainstallation+is%3Aopen)
+- [Closed Issues](https://github.com/zenodo/zenodo/issues?q=is%3Aissue+label%3Ainstallation+is%3Aclosed)
+
+Another place is the section below titled [List of known issues](#list-of-known-issues).
+
+## How to report a new problem effectively
+
+If you haven't found your problem in the places mentioned above, it is important to create an Issue on Zenodo with the accurate description of your problem, and then asking on Gitter (in that order! ;) ). This way we can help you faster and more effective. Gitter is great for quick general questions, but *awful* for helping you debug a 3-page Flask stacktrace. Moreover, your question can be lost in the avalanche of other messages before we can see it. After you've created an Issue on Zenodo, you can ask on Gitter to take a look at it and paste the link to the Issue, this way it's more persistent.
+
+**When submitting an issue it is crucial to provide the following:**
+
+- Your OS (Linux, OSX, Windows?)
+- Whether you use docker for DB, ES, MQ, Cache etc. or do you run those services "on metal".
+- If you are following the Installation Guide (http://zenodo.readthedocs.io/en/latest/) mention the step at which it happens.
+- Stacktrace if you are getting some on the terminal, screenshot if it's some error on the webpage.
+- If relevant to the error - provide the version of an application that is failing:
+  - NPM error? What's you NPM version?
+  - An error when running the server with "Invenio-Deposit"? What's the output of ``pip show invenio-deposit``?
+  - Elasticsearch error? - ..you guessed it! :)
+
+# List of known issues
 ## A build in Travis grid fails with the following error:
 ```
 E           ConnectionTimeout: ConnectionTimeout caused by - ReadTimeout(HTTPConnectionPool(host='localhost', port=9200): Read timed out. (read timeout=10))
 ```
 
-**Answer:** It's an issue with elasticsearch timing out. Just restart the build and it should pass.
+**Answer:** It's not an issue with your code but a known issue with elasticsearch timing out on our test setup. Just ping us (@krzysztof or @slint) on the PR that travis fails with ES timeout and we will restart the build (it should pass)..
 
 ## Error during ``zenodo run``:
 ```
 sqlalchemy.exc.OperationalError: (psycopg2.OperationalError) fe_sendauth: no password supplied
 ```
 
-**Answer:** This is because you need to set the configuration for your database (take a look at the variable ``SQLALCHEMY_DATABASE_URI`` in the [config](https://github.com/zenodo/zenodo/blob/master/zenodo/config.py#L916-L918)). The easiest way to do that is to set it in your shell like this:
+**Answer:** You should be getting this only if you don't use docker for development (which is recommended). This is because you need to set the configuration for your database (take a look at the variable ``SQLALCHEMY_DATABASE_URI`` in the [config](https://github.com/zenodo/zenodo/blob/master/zenodo/config.py#L916-L918)). The easiest way to do that is to set it in your shell like this:
 
 ```sh
 export APP_SQLALCHEMY_DATABASE_URI="postgresql://admin:zenodo@localhost/zenodo"
@@ -78,3 +111,10 @@ If still getting problems related to npm try out using different connections ins
 1. http://stackoverflow.com/questions/7559648/is-there-a-way-to-make-npm-install-the-command-to-work-behind-proxy
 2. http://stackoverflow.com/questions/25660936/using-npm-behind-corporate-proxy-pac
 3. https://github.com/angular/angular-phonecat/issues/235
+
+## Changes to Zenodo take several minutes to show up on the webpage!
+
+**Answer:** This can be realted to two things:
+
+1. If you are modifying anything on the Zenodo frontpage, know that it is cached with a 10-minute timeout (see [frontpage/views.py#L62](https://github.com/zenodo/zenodo/blob/master/zenodo/modules/frontpage/views.py#L62)). For development you can comment-out this decorator (just make sure not to commit this changes to your PR).
+1. You need to restart the application and sometimes the celery worker (if you have modified any of the code in celery tasks) for the code to be picked up. Alternatively run Zenodo in DEBUG mode, which should at least restart the application by itself (see [HERE](http://zenodo.readthedocs.io/en/latest/usage.html#running)).
