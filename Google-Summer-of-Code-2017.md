@@ -366,6 +366,10 @@ then be plugged into our search engine.
 * Some metadata needs cleaning, e.g.: keywords contains very useful information in general, but it's "dirty" - sometimes it's a list of strings (as it should), but sometimes it's a list with a single string containing comma-separated keywords - you might need to take good look at the data and clean it up a bit to get some useful information.
 * A good classifier will depend on general text fields such "description", "title", "keywords", "filename"/"filetype", "subjects" etc. and less on publishing conditions or time-related fields, such as "publication_date". Many SPAM records on Zenodo were published within one day by a spammer with a script. In this case "publication_date" might emerge as a very good SPAM/NON-SPAM differentiating feature, and give you false "good" classification score during training, but would probably fail miserably for any new batch-SPAM that might come in the future.
 * It is not guaranteed that metadata which was classified as non-spam might not be a SPAM record indeed. Classification was done selectively by a human, hence there is probably is a lot of false-negatives in the data.
+* For the "domain" classifier, you can use the information available in "communities". A simple way to define a "Domain" is to do a search on Zenodo's Communities (which look into descriptions and titles). E.g. one could define domains as follows:
+
+  * A record belongs to domain "Astronomy" if it belong to any of those communities: https://zenodo.org/communities/?p=astronomy
+  * Similarly, "Biology" - https://zenodo.org/communities/?p=biology
 
 **Expected outcome**:
 
