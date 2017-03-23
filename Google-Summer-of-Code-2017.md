@@ -415,6 +415,7 @@ Nonetheless, it will have to follow the coding guidelines and coding style of
 our main codebase.
 
 Some ideas and requirements:
+* Relevant RFC from Invenio community on how to make it a generic module: https://github.com/inveniosoftware/invenio/issues/3796
 * Reading, testing and very good understanding of Zenodo's [REST
   API](https://zenodo.org/dev)
     * **Remember to use your local instance of Zenodo for testing, not production!**
