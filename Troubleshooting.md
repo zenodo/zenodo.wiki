@@ -32,6 +32,10 @@ If you haven't found your problem in the places mentioned above, it is important
   - NPM error? What's you NPM version?
   - An error saying something about "Invenio-Deposit"? What's the version? (include output of ``pip show invenio-deposit``)?
   - Elasticsearch error? ..you guessed it! :)
+- If the error occurs at some point during development after you've already installed Zenodo:
+  - What is the state of code at the moment?
+   - Did you modify anything? What's the top commit hash (``git log``) and what changes are in the stage (``git status``).
+   - Did you install any of the invenio packages locally?
 
 # List of known issues
 ## Q: A build in Travis grid fails with the following error:
