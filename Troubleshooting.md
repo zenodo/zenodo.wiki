@@ -126,7 +126,7 @@ If still getting problems related to npm try out using different connections ins
 1. If you are modifying anything on the Zenodo frontpage, know that it is cached with a 10-minute timeout (see [frontpage/views.py#L62](https://github.com/zenodo/zenodo/blob/master/zenodo/modules/frontpage/views.py#L62)). For development you can comment-out this decorator (just make sure not to commit this changes to your PR).
 1. You need to restart the application and sometimes the celery worker (if you have modified any of the code in celery tasks) for the code to be picked up. Alternatively run Zenodo in DEBUG mode, which should at least restart the application by itself (see [HERE](http://zenodo.readthedocs.io/en/latest/usage.html#running)).
 
-## Q: Having some issues with OSX and PostgreSQL/psycopg2
+## Q: OSX and PostgreSQL/psycopg2 installation issues.
 Usually it manifests itself like this:
 ```
 ImportError: dlopen(/Users/youruser/Envs/zenodo/lib/python2.7/site-packages/psycopg2/_psycopg.so, 2): Library not loaded: @rpath/libssl.1.0.0.dylib
