@@ -16,7 +16,7 @@ If you find any information missing, let us know and we'll add it here.
     1. [Discussion channels](#discussion-channels)
     1. [How to get started](#how-to-get-started)
     1. [What we can offer and what we expect](#what-we-can-offer-and-what-we-expect)
-1. [**Zenodo Troubleshooting**](https://github.com/zenodo/zenodo/wiki/Troubleshooting)
+1. [**Zenodo Troubleshooting**](#zenodo-troubleshooting)
 1. [How to contact us](#how-to-contact-us)
 1. [**Ideas List**](#ideas-list)
     1. [Researcher Profiles](#researcher-profiles)
@@ -141,6 +141,9 @@ you tips on how you can continue your journey with Zenodo. Have an idea for a co
 service on top of Zenodo? Perhaps code Zenodo as part of a BSc/MSc thesis? Want
 to use Zenodo data for a cool machine learning or other research project? Ask
 away, and we'll be happy to help and guide you further!
+
+# Zenodo Troubleshooting
+Once again, if you find any problems with installation or development setup, please take a look at our [**Troubleshooting guide**](https://github.com/zenodo/zenodo/wiki/Troubleshooting). You will find information on how to browse for solved problems and how to effectively report new problems!
 
 # How to contact us
 
