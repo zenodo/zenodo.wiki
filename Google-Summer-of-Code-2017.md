@@ -16,6 +16,7 @@ If you find any information missing, let us know and we'll add it here.
     1. [Discussion channels](#discussion-channels)
     1. [How to get started](#how-to-get-started)
     1. [What we can offer and what we expect](#what-we-can-offer-and-what-we-expect)
+1. [**Zenodo Troubleshooting**](https://github.com/zenodo/zenodo/wiki/Troubleshooting)
 1. [How to contact us](#how-to-contact-us)
 1. [**Ideas List**](#ideas-list)
     1. [Researcher Profiles](#researcher-profiles)
