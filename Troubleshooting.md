@@ -129,8 +129,8 @@ If still getting problems related to npm try out using different connections ins
 ## Q: Having some issues with OSX and PostgreSQL/psycopg2
 Usually it manifests itself like this:
 ```
-ImportError: dlopen(/Users/youruser/Envs/env1/lib/python2.7/site-packages/psycopg2/_psycopg.so, 2): Library not loaded: @rpath/libssl.1.0.0.dylib
-  Referenced from: /Users/youruser/Envs/env1/lib/python2.7/site-packages/psycopg2/_psycopg.so
+ImportError: dlopen(/Users/youruser/Envs/zenodo/lib/python2.7/site-packages/psycopg2/_psycopg.so, 2): Library not loaded: @rpath/libssl.1.0.0.dylib
+  Referenced from: /Users/youruser/Envs/zenodo/lib/python2.7/site-packages/psycopg2/_psycopg.so
   Reason: image not found
 ```
 
