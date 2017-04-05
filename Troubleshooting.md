@@ -67,6 +67,20 @@ elasticsearch.exceptions.NotFoundError: TransportError(404, 'index_not_found_exc
 elasticsearch.exceptions.RequestError: TransportError(400, 'mapper_parsing_exception', 'No handler for type [attachment] declared on field [_attachment]')
 ```
 
+First of all, if you get this error:
+```
+elasticsearch.exceptions.NotFoundError: TransportError(404, 'index_not_found_exception', 'no such index')
+```
+...and you're run Zenodo successfully before, it's possible that ES got scrambled (most likely because you ran a unit test, which was using ES). Try to execute the following to fix that:
+```
+zenodo index destroy --force
+zenodo index init
+zenodo migration reindex -t od_lic
+zenodo migration reindex -t recid
+zenodo migration reindex -t depid
+zenodo index run
+```
+
 **Answer:** Make sure you are using Elasticsearch in version 2.x. Elasticsearch 5.x is not yet supported. Another requirement is the [Elasticsearch Mapper Attachments Plugin](https://github.com/elastic/elasticsearch-mapper-attachments), used for file content indexing, which can be installed by running
 
 ``/usr/share/elasticsearch/bin/plugin install -b mapper-attachments``
