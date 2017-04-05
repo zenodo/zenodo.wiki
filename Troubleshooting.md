@@ -81,6 +81,8 @@ zenodo migration reindex -t depid
 zenodo index run
 ```
 
+otherwise, read along:
+
 **Answer:** Make sure you are using Elasticsearch in version 2.x. Elasticsearch 5.x is not yet supported. Another requirement is the [Elasticsearch Mapper Attachments Plugin](https://github.com/elastic/elasticsearch-mapper-attachments), used for file content indexing, which can be installed by running
 
 ``/usr/share/elasticsearch/bin/plugin install -b mapper-attachments``
