@@ -2,8 +2,8 @@
 
 This small guide will help resolve some of the common issues with running Zenodo locally, both installation (see [the documentaion](http://zenodo.readthedocs.io) and the development setup, which boils down to two things:
 
-1. How to find the answer in already reported problems.
-2. How to report a new problem effectively.
+1. How to find the answer in already reported problems
+2. How to report a new problem effectively
 
 **NOTE:** A lot of errors are often related to:
 - Not using docker for development, but installing the services (DB, ES, etc.) system-wide (with different versions available for your OS, a million other things, which can complicate debugging process). We *highly* recommend spending some time to set up docker properly - this way we are all on the same page (more or less). You will gain this time back later on by not having to deal with a lot of nasty problems. Also, if the problem will look like it's specific to your OS, we won't be able to help you out, as we won't be able to reproduce it ourselves.
